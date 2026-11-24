@@ -586,12 +586,10 @@
 #view-home .zone[data-theme="especificaciones"]{
   --za:#E0A020; --za-l:#F8C957; --za-d:#C27A06; --zs:#A9792B; --zs-l:#C99C4E; --zs-d:#7B5416;
   --zt:#FEF5DC; --zt2:#F9E0A0; --zbd:rgba(224,160,32,.38); --zpill:#3b2300;}
-#view-home .zone[data-theme="innovacion"]{
-  --za:#2E7F33; --za-l:#58B05E; --za-d:#1A5E20; --zs:#6C8F70; --zs-l:#8FAE93; --zs-d:#48694C;
-  --zt:#E8F5E9; --zt2:#C6E5C9; --zbd:rgba(26,94,32,.28); --zpill:#fff;}
+#view-home .zone[data-theme="innovacion"]{ --za:#7B34B5; --za-l:#9A5FD0; --za-d:#561F86; --zs:#8A6FA3; --zs-l:#AB94C0; --zs-d:#634B7B; --zt:#F4EAFB; --zt2:#E2CCF3; --zbd:rgba(86,31,134,.28); --zpill:#fff;}
 #view-home .zone[data-theme="directorio"]{
-  --za:#3B27A6; --za-l:#6A55D8; --za-d:#22106F; --zs:#7C6FB0; --zs-l:#9E93CD; --zs-d:#574B8C;
-  --zt:#F1E8FB; --zt2:#D8C6F3; --zbd:rgba(42,23,137,.28); --zpill:#fff;}
+  --za:#1B8A4C; --za-l:#3FB777; --za-d:#0B5C32; --zs:#5F8F73; --zs-l:#86B198; --zs-d:#3E6B50;
+  --zt:#E6F6EC; --zt2:#C2E8D1; --zbd:rgba(11,92,50,.28); --zpill:#fff;}
 
 /* ===== ZONAS: superficie con relieve ===== */
 #view-home .zone{position:relative;margin-top:14px;padding:8px 16px 38px;border-radius:18px;border:1px solid var(--zbd);
@@ -635,10 +633,10 @@
 
 /* ===== ZONAS: listas de capítulos / documentos como tarjetas ===== */
 #view-home .zone .chapter-list,
-#view-home .zone #chapter-docs-list,#view-home .zone #v3-chapter-docs-list,#view-home .zone #precios-hist-files-list{
+#view-home .zone #chapter-docs-list,#view-home .zone #v3-chapter-docs-list{
   background:#fff;border:1px solid var(--zbd);border-radius:14px;padding:6px 20px;
   box-shadow:0 20px 32px -26px rgba(32,8,12,.6),inset 0 1px 0 #fff;}
-#view-home .zone #chapter-docs-list,#view-home .zone #v3-chapter-docs-list,#view-home .zone #precios-hist-files-list{max-width:760px;margin:0 auto;}
+#view-home .zone #chapter-docs-list,#view-home .zone #v3-chapter-docs-list{max-width:760px;margin:0 auto;}
 #view-home .zone .chapter-row,#view-home .zone .et-doc-row{border-bottom-color:var(--zbd);}
 #view-home .zone .chapter-row:last-child,#view-home .zone .et-doc-row:last-child{border-bottom:0;}
 #view-home .zone .chapter-row:hover{background:var(--zt);}
@@ -694,6 +692,138 @@
 @media (max-width:900px){#view-home .cz-grid{--cols:2 !important;}}
 @media (max-width:560px){#view-home .cz-grid{--cols:1 !important;}}
 
+
+/* ===== Información histórica: filas con enlace, conteo por año y opción POT 190 / POT 555 ===== */
+#view-home .zone .hist-sub{margin:0 0 16px;text-align:center;font-size:12.5px;color:var(--slate);}
+#view-home .zone .chapter-row .cr-meta{white-space:nowrap;}
+#view-home .zone .et-doc-row.ed-link{align-items:center;gap:12px;padding:12px 10px;border-radius:8px;color:inherit;text-decoration:none;cursor:pointer;transition:background .15s ease;}
+#view-home .zone .et-doc-row.ed-link:hover,#view-home .zone .et-doc-row.ed-link:focus-visible{background:var(--zt);outline:0;}
+#view-home .zone .et-doc-row.ed-link .ed-name{flex:1 1 auto;min-width:0;font-weight:600;overflow-wrap:anywhere;}
+#view-home .zone .ed-ext{flex:none;font-size:10px;font-weight:800;letter-spacing:.06em;color:var(--za-d);background:var(--zt);border:1px solid var(--zbd);border-radius:6px;padding:2px 7px;}
+#view-home .zone .ed-dl{flex:none;width:16px;height:16px;color:var(--za);}
+#view-home .zone .hist-switch{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:0 0 18px;}
+#view-home .zone .hs-btn{display:inline-flex;align-items:center;gap:8px;font:inherit;font-size:13px;font-weight:700;color:var(--za-d);background:#fff;border:1.5px solid var(--zbd);border-radius:999px;padding:8px 18px;cursor:pointer;box-shadow:0 8px 16px -12px rgba(32,8,12,.55);transition:transform .15s ease,box-shadow .15s ease;}
+#view-home .zone .hs-btn:hover{transform:translateY(-1px);}
+#view-home .zone .hs-btn.is-on{color:#fff;border-color:transparent;background:linear-gradient(180deg,var(--za-l),var(--za) 55%,var(--za-d));box-shadow:0 12px 20px -12px var(--za-d),inset 0 1px 0 rgba(255,255,255,.35);}
+#view-home .zone .hs-soon{font-size:9.5px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--za-d);background:var(--zt);border-radius:999px;padding:2px 8px;}
+#view-home .zone .hs-btn.is-on .hs-soon{background:rgba(255,255,255,.88);}
+#view-home .zone .hist-soon{max-width:640px;margin:14px auto 0;padding:22px 26px;text-align:center;background:#fff;border:1.5px dashed var(--zbd);border-radius:14px;color:var(--ink);}
+#view-home .zone .hist-soon b{display:block;font-size:14px;font-weight:800;color:var(--za-d);margin-bottom:6px;}
+#view-home .zone .hist-soon p{margin:0;font-size:13px;line-height:1.5;color:var(--slate);}
+/* ===== Información histórica: años y archivos en una sola vista (selector de año + lista del año elegido) ===== */
+#view-home .zone .hist-years{width:100%;max-width:1000px;margin:6px auto 0;}
+#view-home .zone .yr-tabs{--per:9;--perm:5;--g:10px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px var(--g);
+  max-width:calc(var(--per) * 74px + (var(--per) - 1) * var(--g) + 2px);margin:4px auto 22px;}
+#view-home .zone .yr-tab{flex:0 0 calc((100% - (var(--per) - 1) * var(--g) - 2px) / var(--per));min-width:0;font:inherit;font-size:13.5px;font-weight:800;text-align:center;padding:9px 0;border-radius:999px;
+  color:var(--za-d);background:#fff;border:1.5px solid var(--zbd);cursor:pointer;
+  box-shadow:0 8px 14px -10px rgba(32,8,12,.55),inset 0 1px 0 #fff;transition:transform .15s ease,box-shadow .15s ease;}
+#view-home .zone .yr-tab:hover{transform:translateY(-2px);}
+#view-home .zone .yr-tab:focus-visible{outline:3px solid var(--za-l);outline-offset:2px;}
+#view-home .zone .yr-tab.is-on{color:var(--zpill);border-color:transparent;
+  background:linear-gradient(180deg,var(--za-l),var(--za) 55%,var(--za-d));
+  box-shadow:0 12px 18px -10px var(--za-d),inset 0 1px 0 rgba(255,255,255,.4);}
+#view-home .zone .yr-panel{position:relative;max-width:760px;margin:0 auto;padding:6px 22px 10px;background:#fff;
+  border:1px solid var(--zbd);border-radius:16px;box-shadow:0 22px 34px -26px rgba(32,8,12,.6),inset 0 1px 0 #fff;}
+#view-home .zone .yr-panel::before{content:'';position:absolute;left:22px;right:22px;top:0;height:3px;border-radius:0 0 3px 3px;
+  background:linear-gradient(90deg,var(--za-l),var(--za-d));}
+#view-home .zone .yp-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:18px 6px 12px;
+  border-bottom:1px solid var(--zbd);}
+#view-home .zone .yp-head b{font-size:26px;line-height:1;font-weight:800;color:var(--za-d);}
+#view-home .zone .yp-head span{font-size:12.5px;font-weight:600;color:var(--slate);}
+#view-home .zone .yp-list .et-doc-row:last-child{border-bottom:0;}
+
+/* ===== Directorio: píldoras largas, niveles (Formatos · Versión histórica) y bloque de contacto ===== */
+#view-home .zone .panel-intro p + p{margin-top:10px;}
+#view-home .zone #directorio-circles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px 22px;align-items:start;justify-items:center;width:100%;flex:1 1 100%;}
+#view-home .zone #directorio-circles .quicknav-item{width:100%;max-width:270px;}
+#view-home .zone #directorio-circles .quicknav-item b{max-width:100%;padding:12px 22px;line-height:1.32;}
+#view-home .zone #directorio-circles .quicknav-item.qn-wide b{border-radius:30px;}
+#view-home .zone #directorio-circles .quicknav-item b small{display:block;margin-top:2px;font-size:11px;font-weight:500;letter-spacing:.01em;}
+#view-home .zone #directorio-circles .quicknav-item .qn-upd{display:block;max-width:270px;margin-top:-6px;font-size:12.5px;font-weight:700;line-height:1.35;color:var(--ink);text-wrap:balance;}
+
+#view-home .zone .lv-back{display:flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;color:var(--za-d);margin-bottom:18px;}
+#view-home .zone .lv-back svg{width:13px;height:13px;flex:none;}
+#view-home .zone .lv-back:hover{text-decoration:underline;}
+#view-home .zone .dir-h{margin:0 auto;max-width:780px;text-align:center;font-size:19px;line-height:1.3;font-weight:800;color:var(--za-d);}
+#view-home .zone .dir-h::after{content:'';display:block;width:72px;height:4px;border-radius:3px;margin:14px auto 0;
+  background:linear-gradient(90deg,var(--za-l),var(--za-d));box-shadow:0 4px 8px -4px var(--zbd);}
+#view-home .zone .dir-lead{margin:16px auto 24px;max-width:720px;text-align:center;font-size:13.5px;line-height:1.6;color:var(--slate);}
+
+#view-home .zone .fmt-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:18px;width:100%;max-width:840px;margin:6px auto 0;}
+#view-home .zone .fmt-card{position:relative;flex:1 1 320px;max-width:410px;display:flex;flex-direction:column;align-items:flex-start;gap:13px;
+  padding:24px 22px 22px;background:linear-gradient(180deg,#fff 0%,#fff 55%,var(--zt) 165%);border:1px solid var(--zbd);border-radius:16px;
+  box-shadow:0 22px 34px -26px rgba(32,8,12,.6),inset 0 1px 0 #fff;}
+#view-home .zone .fmt-card::before{content:'';position:absolute;left:22px;right:22px;top:0;height:3px;border-radius:0 0 3px 3px;
+  background:linear-gradient(90deg,var(--za-l),var(--za-d));}
+#view-home .zone .fmt-top{display:flex;align-items:center;gap:11px;}
+#view-home .zone .fmt-ic{flex:none;width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--za-d);
+  border:3px solid transparent;
+  background:radial-gradient(circle at 30% 24%,#fff 0%,#fff 45%,var(--zt) 100%) padding-box,
+             linear-gradient(140deg,var(--za-l),var(--za-d)) border-box;
+  box-shadow:0 9px 13px -9px rgba(32,8,12,.6),inset 0 2px 3px rgba(255,255,255,.95);}
+#view-home .zone .fmt-ic svg{width:20px;height:20px;}
+#view-home .zone .fmt-code{font-size:13px;font-weight:800;letter-spacing:.01em;color:var(--za-d);}
+#view-home .zone .fmt-card h4{margin:0;font-size:15.5px;line-height:1.3;font-weight:800;color:var(--ink);}
+#view-home .zone .fmt-actions{display:flex;flex-direction:column;align-items:flex-start;gap:10px;width:100%;padding-top:4px;}
+#view-home .zone .fmt-dl,#view-home .zone .dc-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:inherit;font-size:12.5px;font-weight:800;
+  color:var(--zpill);text-decoration:none;padding:10px 20px;border-radius:999px;border:0;cursor:pointer;
+  background:linear-gradient(180deg,var(--za-l),var(--za) 55%,var(--za-d));
+  box-shadow:0 12px 18px -10px var(--za-d),inset 0 1px 0 rgba(255,255,255,.4),inset 0 -2px 3px rgba(0,0,0,.12);
+  transition:transform .15s ease,box-shadow .15s ease;}
+#view-home .zone .fmt-dl:hover,#view-home .zone .dc-btn:hover{transform:translateY(-2px);}
+#view-home .zone .fmt-dl:focus-visible,#view-home .zone .dc-btn:focus-visible,#view-home .zone .fmt-video:focus-visible{outline:3px solid var(--za-l);outline-offset:3px;}
+#view-home .zone .fmt-dl svg,#view-home .zone .dc-btn svg{width:15px;height:15px;flex:none;}
+#view-home .zone .fmt-video{display:inline-flex;align-items:center;justify-content:center;gap:8px;box-sizing:border-box;width:100%;font-size:12.5px;font-weight:800;
+  color:var(--za-d);text-decoration:none;padding:9px 16px;border-radius:12px;background:#fff;border:1.5px solid var(--za);
+  box-shadow:0 8px 14px -12px rgba(32,8,12,.55);transition:transform .15s ease,background .15s ease;}
+#view-home .zone .fmt-video:hover{background:var(--zt);transform:translateY(-1px);}
+#view-home .zone .fmt-video svg{width:13px;height:13px;flex:none;}
+
+#view-home .zone .dir-contact{position:relative;overflow:hidden;max-width:1000px;margin:34px auto 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  background:linear-gradient(180deg,var(--zt) 0%,#fff 140%);border:1px solid var(--zbd);border-radius:16px;
+  box-shadow:0 22px 34px -26px rgba(32,8,12,.6),inset 0 1px 0 #fff;}
+#view-home .zone .dir-contact::before{content:'';position:absolute;left:0;right:0;top:0;height:4px;
+  background:linear-gradient(90deg,var(--za-d),var(--za-l) 50%,var(--za-d));}
+#view-home .zone .dc-left,#view-home .zone .dc-right{padding:28px 30px 26px;}
+#view-home .zone .dc-left{border-right:1px solid var(--zbd);}
+#view-home .zone .dc-left h4{margin:0 0 14px;font-size:19px;line-height:1.25;font-weight:800;color:var(--za-d);}
+#view-home .zone .dc-mod{margin:0 0 8px;font-size:13.5px;line-height:1.4;font-weight:800;color:var(--ink);}
+#view-home .zone .dc-mail{display:inline-block;margin-bottom:8px;font-size:14px;font-weight:700;color:var(--za-d);
+  text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere;}
+#view-home .zone .dc-dir{margin:0;font-size:12.5px;line-height:1.5;color:var(--slate);}
+#view-home .zone .dc-right{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:16px;}
+#view-home .zone .dc-right p{margin:0;font-size:13.5px;line-height:1.6;color:var(--ink);}
+
+@media (min-width:700px){
+  #view-home .zone .fmt-card h4{min-height:2.6em;}
+}
+@media (max-width:1060px){
+  #view-home .zone #directorio-circles{grid-template-columns:repeat(2,minmax(0,1fr));max-width:620px;margin:0 auto;gap:34px 22px;}
+}
+@media (max-width:760px){
+  #view-home .zone .dir-contact{grid-template-columns:minmax(0,1fr);}
+  #view-home .zone .dc-left{border-right:0;border-bottom:1px solid var(--zbd);}
+  #view-home .zone .dc-left,#view-home .zone .dc-right{padding:24px 22px 22px;}
+}
+@media (max-width:560px){
+  #view-home .zone .yr-tabs{--g:8px;max-width:calc(var(--perm) * 74px + (var(--perm) - 1) * var(--g) + 2px);gap:10px var(--g);}
+  #view-home .zone .yr-tab{flex-basis:calc((100% - (var(--perm) - 1) * var(--g) - 2px) / var(--perm));font-size:13px;padding:8px 0;}
+  #view-home .zone .yr-panel{padding:4px 12px 8px;}
+  #view-home .zone .yp-list .et-doc-row.ed-link{flex-wrap:wrap;row-gap:6px;}
+  #view-home .zone .yp-list .et-doc-row.ed-link .ed-name{flex:1 1 100%;}
+  #view-home .zone #directorio-circles{gap:28px 12px;}
+  #view-home .zone #directorio-circles .qn-wide{grid-column:1 / -1;}
+  #view-home .zone #directorio-circles .quicknav-item b{min-width:0;padding:11px 14px;}
+  #view-home .zone .dc-mail{font-size:12.5px;}
+  #view-home .zone .fmt-card{flex-basis:100%;max-width:none;padding:22px 18px 18px;}
+  #view-home .zone .dir-h{font-size:17px;}
+}
+
+/* ===== Presentación de alternativas innovadoras: 3 botones centrados y de igual ancho ===== */
+#view-home .zone #panel-innovacion{justify-content:center;gap:24px clamp(20px,4vw,90px);}
+#view-home .zone #panel-innovacion .quicknav-item{flex:1 1 0;min-width:170px;max-width:300px;}
+/* Celular: las 5 tarjetas del inicio en una sola columna (antes se salían de la pantalla y obligaban a desplazar de lado) */
+@media (max-width:640px){#view-home .cards{grid-template-columns:1fr;}}
 </style>
 </head>
 <body>
@@ -914,7 +1044,7 @@
   </div>
 
   <div class="cards">
-    <a class="card" style="--ac:#1A5E20;--btn:#2E7F33;--bg:linear-gradient(135deg,#E3F4E2,#E9F5EB);--bd:rgba(26,94,32,.18);" href="https://geoportal-idu.hub.arcgis.com/" target="_blank" rel="noopener">
+    <a class="card" style="--ac:#0F4C81;--btn:#1E6FBF;--bg:linear-gradient(135deg,#E4EEFA,#D5E5F7);--bd:rgba(15,76,129,.22);" href="https://geoportal-idu.hub.arcgis.com/" target="_blank" rel="noopener">
       <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.7-6.5-11A6.5 6.5 0 0 1 18.5 10c0 5.3-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3"/></svg></div>
       <div class="tx"><b>Geoportal</b><span>Datos georreferenciados, inventarios, estado, visores e indicadores.</span></div>
       <div class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></div>
@@ -929,12 +1059,12 @@
       <div class="tx"><b>Especificaciones y documentos técnicos</b><span>Guías, manuales, estudios y cartillas.</span></div>
       <div class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></div>
     </a>
-    <a class="card" style="--ac:#1A5E20;--btn:#2C7E30;--bg:linear-gradient(135deg,#E8F6E9,#DFF2DF);--bd:rgba(26,94,32,.18);" href="#innovacion" data-zone="innovacion">
+    <a class="card" style="--ac:#561F86;--btn:#7B34B5;--bg:linear-gradient(135deg,#F3E8FB,#E8D7F6);--bd:rgba(86,31,134,.22);" href="#innovacion" data-zone="innovacion">
       <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 4C10 4 4 10 4 18v1h1c8 0 14-6 14-14V4Z"/><path d="M8.5 18c3-3 6-6 10-10.5"/></svg></div>
-      <div class="tx"><b>Presentación de alternativas innovadoras</b><span>Productos, técnicas, soluciones innovadoras y buenas prácticas.</span></div>
+      <div class="tx"><b>Presentación de alternativas innovadoras</b><span>Productos, técnicas o tecnologías innovadoras.</span></div>
       <div class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></div>
     </a>
-    <a class="card" style="--ac:#2A1789;--btn:#1D027D;--bg:linear-gradient(135deg,#F1E5FB,#E6D6F8);--bd:rgba(42,23,137,.2);" href="#directorio" data-zone="directorio">
+    <a class="card" style="--ac:#0B5C32;--btn:#17804A;--bg:linear-gradient(135deg,#E6F6EC,#D3EFDF);--bd:rgba(11,92,50,.2);" href="#directorio" data-zone="directorio">
       <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.2"/><circle cx="5.5" cy="10" r="2.3"/><circle cx="18.5" cy="10" r="2.3"/><path d="M6.5 20c0-3.3 2.4-5.4 5.5-5.4s5.5 2.1 5.5 5.4"/><path d="M1.5 18c.2-2.2 1.6-3.6 3.6-3.9M22.5 18c-.2-2.2-1.6-3.6-3.6-3.9"/></svg></div>
       <div class="tx"><b>Directorio</b><span>Empresas, productos, materiales y gestores de RCD.</span></div>
       <div class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></div>
@@ -1021,23 +1151,21 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" width="13" height="13"><path d="m15 6-6 6 6 6"/></svg>
         Volver a categorías
       </a>
-      <h3 id="precios-hist-years-title" style="font-size:16px;font-weight:800;color:var(--ink);margin:0 0 14px;text-align:center;"></h3>
-      <div class="chapter-list" id="precios-hist-years-list"></div>
-    </div>
-<div id="precios-hist-files-level" style="display:none;flex-direction:column;flex:1 1 100%;width:100%;padding:0 10px;">
-      <a href="javascript:void(0)" onclick="document.getElementById('precios-hist-files-level').style.display='none'; document.getElementById('precios-hist-years-level').style.display='flex';" style="display:flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;color:var(--za-d);margin-bottom:18px;">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" width="13" height="13"><path d="m15 6-6 6 6 6"/></svg>
-        Volver a años
-      </a>
-      <h3 id="precios-hist-files-title" style="font-size:16px;font-weight:800;color:var(--ink);margin:0 0 14px;text-align:center;"></h3>
-      <div id="precios-hist-files-list"></div>
+      <h3 id="precios-hist-years-title" style="font-size:16px;font-weight:800;color:var(--ink);margin:0 0 4px;text-align:center;"></h3>
+      <p class="hist-sub">Todas las publicaciones registradas, por año</p>
+      <div id="precios-hist-switch" class="hist-switch" style="display:none;"></div>
+      <div class="hist-years" id="precios-hist-years-list"></div>
+      <div id="precios-hist-pot555" class="hist-soon" style="display:none;">
+        <b>POT 555 · Próximamente</b>
+        <p>Los costos estimados con base en las franjas funcionales del POT 555 se publicarán en esta sección, con su opción de descarga, una vez estén disponibles.</p>
+      </div>
     </div>
   </div>
   <div class="zone-pane" id="pane-especificaciones" style="display:none;">
 <div class="quicknav-band tab-panel" id="panel-especificaciones" style="display:none;">
       <div class="panel-intro">
         <h2>Sistema de especificaciones y documentos técnicos</h2>
-        <p>Constituye el conjunto estructurado de bases de datos y documentos técnicos interconectados, cuyo propósito es brindar lineamientos convencionales y de innovación para la gestión de los activos que conforman la infraestructura vial y espacio público.</p>
+        <p>Conjunto estructurado de bases de datos y documentos técnicos interconectados, cuyo propósito es brindar lineamientos convencionales y de innovación para la gestión de los activos que conforman la infraestructura vial y espacio público.</p>
       </div>
 
       <div id="etg-circles" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:24px;flex:1 1 100%;width:100%;">
@@ -1198,12 +1326,12 @@
   <div class="zone-pane" id="pane-innovacion" style="display:none;">
 <div class="quicknav-band tab-panel" id="panel-innovacion" style="display:none;">
       <div class="panel-intro">
-        <h2>Sistema de innovación</h2>
-        <p>Proceso desarrollado por el IDU para articular a Entidades públicas, actores de la construcción, academia y proveedores para conocer, estudiar e implementar productos, técnicas y tecnologías innovadoras que optimicen el ciclo de vida de la infraestructura vial.</p>
+        <h2>Presentación de alternativas innovadoras</h2>
+        <p>Protocolo para que Entidades públicas, proveedores de materiales o servicios, academia o cualquier actor perteneciente al gremio de la construcción, presente al IDU los productos, técnicas o tecnologías innovadoras que optimicen el ciclo de vida de la infraestructura, con el fin de acceder a espacios técnicos de conocimiento.</p>
       </div>
       <a class="quicknav-item" href="https://www.idu.gov.co/page/productos-tecnicas-o-tecnologias-innovadoras-y-sos" style="--accent:var(--za);--accent-l:var(--za-l);--accent-d:var(--za-d);--pill:var(--zpill)">
         <div class="quicknav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 4C10 4 4 10 4 18v1h1c8 0 14-6 14-14V4Z"/><path d="M8.5 18c3-3 6-6 10-10.5"/></svg></div>
-        <b>Presentación<br>alternativas</b>
+        <b>Procedimiento de presentación<br>de alternativas</b>
         <span class="qn-desc">Guía GU-IC-17</span>
         <div class="qn-tooltip">Procedimiento de acercamiento entre el IDU y Entidades públicas, actores de la construcción, academia y proveedores para presentar alternativas innovadoras aplicable al desarrollo de la infraestructura vial.</div>
       </a>
@@ -1215,21 +1343,9 @@
       </a>
       <a class="quicknav-item" href="https://www.idu.gov.co/page/productos-tecnicas-o-tecnologias-innovadoras-y-sos" style="--accent:var(--za);--accent-l:var(--za-l);--accent-d:var(--za-d);--pill:var(--zpill)">
         <div class="quicknav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2.5h9l4 4V21a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V3.5a1 1 0 0 1 1-1Z"/><path d="M14.5 2.5V7h4.5M8 12.5h8M8 16h8M8 9h4"/></svg></div>
-        <b>Directorio</b>
+        <b>Directorio<br>de innovadores</b>
         <span class="qn-desc">Formato FO-IC-16</span>
         <div class="qn-tooltip">Instrumento informativo de contacto de proveedores de productos, técnicas y tecnologías innovadoras presentadas al IDU.</div>
-      </a>
-      <a class="quicknav-item" href="https://www.idu.gov.co/page/productos-tecnicas-o-tecnologias-innovadoras-y-sos" style="--accent:var(--za);--accent-l:var(--za-l);--accent-d:var(--za-d);--pill:var(--zpill)">
-        <div class="quicknav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2.5h9l4 4V21a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V3.5a1 1 0 0 1 1-1Z"/><path d="M14.5 2.5V7h4.5M8 12.5h8M8 16h8M8 9h4"/></svg></div>
-        <b>Formato<br>FO-IC-41</b>
-        <span class="qn-desc">Boletín técnico</span>
-        <div class="qn-tooltip">Formato para presentar el boletín técnico de tu producto, técnica o tecnología.</div>
-      </a>
-      <a class="quicknav-item" href="https://www.idu.gov.co/page/productos-tecnicas-o-tecnologias-innovadoras-y-sos" style="--accent:var(--za);--accent-l:var(--za-l);--accent-d:var(--za-d);--pill:var(--zpill)">
-        <div class="quicknav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2.5h9l4 4V21a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V3.5a1 1 0 0 1 1-1Z"/><path d="M14.5 2.5V7h4.5M8 12.5h8M8 16h8M8 9h4"/></svg></div>
-        <b>Formato<br>FO-IC-42</b>
-        <span class="qn-desc">Presentación de visor</span>
-        <div class="qn-tooltip">Formato para presentar el visor de tu alternativa innovadora ante el IDU.</div>
       </a>
     </div>
   </div>
@@ -1237,38 +1353,72 @@
 <div class="quicknav-band tab-panel" id="panel-directorio" style="display:none;">
       <div class="panel-intro">
         <h2>Directorio de materiales, construcción y conservación</h2>
-        <p>El Directorio de Materiales, Construcción y Conservación del Instituto de Desarrollo Urbano (IDU) es un instrumento de carácter informativo que integra y centraliza la información relacionada con el módulo de materiales de construcción y los gestores de RCD.</p>
+        <p>El Directorio de materiales, construcción y conservación del Instituto de Desarrollo Urbano (IDU), es un instrumento de carácter informativo que integra y centraliza la información relacionada con el módulo de materiales de construcción y gestores de RCD.</p>
+        <p>A través del módulo de Materiales de Construcción y Gestores de RCD, facilita la inscripción o renovación y actualización por parte de los usuarios externos, previa verificación del cumplimiento de los requisitos establecidos por el IDU. Asimismo, pone a disposición una herramienta de consulta para apoyar la gestión de los proyectos de la Entidad.</p>
       </div>
-      <a class="quicknav-item" href="https://www.idu.gov.co/page/siipviales/ambiental/portafolio" style="--accent:var(--za);--accent-l:var(--za-l);--accent-d:var(--za-d);--pill:var(--zpill)">
-        <div class="quicknav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></div>
-        <b>Visor Materiales<br>y RCD</b>
-        <span class="qn-desc">Módulo Materiales de Construcción y Gestores de RCD</span>
-        <div class="qn-tooltip">Consulta el listado de proveedores activos de materiales de construcción y gestores de residuos de construcción y demolición (RCD).</div>
-      </a>
-      <a class="quicknav-item" href="https://www.idu.gov.co/page/siipviales/ambiental/portafolio" style="--accent:var(--za);--accent-l:var(--za-l);--accent-d:var(--za-d);--pill:var(--zpill)">
-        <div class="quicknav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.7-6.5-11A6.5 6.5 0 0 1 18.5 10c0 5.3-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.2"/></svg></div>
-        <b>Servicio<br>Geográfico</b>
-        <span class="qn-desc">Materiales y RCD georreferenciado</span>
-        <div class="qn-tooltip">Visualiza el directorio de materiales y RCD georreferenciado en un tablero interactivo.</div>
-      </a>
-      <a class="quicknav-item" href="https://www.idu.gov.co/page/siipviales/ambiental/portafolio" style="--accent:var(--za);--accent-l:var(--za-l);--accent-d:var(--za-d);--pill:var(--zpill)">
-        <div class="quicknav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2.5h9l4 4V21a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V3.5a1 1 0 0 1 1-1Z"/><path d="M14.5 2.5V7h4.5M8 12.5h8M8 16h8M8 9h4"/></svg></div>
-        <b>Formato<br>FO-IC-07</b>
-        <span class="qn-desc">Inscripción o renovación en el Directorio</span>
-        <div class="qn-tooltip">Formato para solicitar la inscripción o renovación de tu empresa en el Directorio.</div>
-      </a>
-      <a class="quicknav-item" href="https://www.idu.gov.co/page/siipviales/ambiental/portafolio" style="--accent:var(--za);--accent-l:var(--za-l);--accent-d:var(--za-d);--pill:var(--zpill)">
-        <div class="quicknav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2.5h9l4 4V21a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V3.5a1 1 0 0 1 1-1Z"/><path d="M14.5 2.5V7h4.5M8 12.5h8M8 16h8M8 9h4"/></svg></div>
-        <b>Formato<br>FO-IC-06</b>
-        <span class="qn-desc">Reporte y suministro de materiales y RCD</span>
-        <div class="qn-tooltip">Formato para reportar el suministro de materiales y servicios de gestión de RCD.</div>
-      </a>
-      <a class="quicknav-item" href="https://www.idu.gov.co/page/siipviales/ambiental/portafolio" style="--accent:var(--zs);--accent-l:var(--zs-l);--accent-d:var(--zs-d);--pill:#fff">
-        <div class="quicknav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="15" rx="2"/><path d="M3.5 9.5h17M8 4.5v3M16 4.5v3"/></svg></div>
-        <b>Información<br>Histórica</b>
-        <span class="qn-desc">Publicaciones anteriores</span>
-        <div class="qn-tooltip">Publicaciones quincenales anteriores del directorio de materiales de construcción y gestores de RCD, desde 2016.</div>
-      </a>
+      <div id="directorio-circles">
+        <a class="quicknav-item qn-wide" href="https://www.idu.gov.co/Archivos_Portal/2026/transparencia/inf-de-interes/siipviales/ambiente/11-noviembre/PUBLICACION-15-DE-NOVIEMBRE-2026.xlsx" target="_blank" rel="noopener" style="--accent:var(--za);--accent-l:var(--za-l);--accent-d:var(--za-d);--pill:var(--zpill)">
+          <div class="quicknav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></div>
+          <b>Visor Módulo de Materiales de Construcción y Gestores de RCD</b>
+          <span class="qn-upd">Actualización a 15 de noviembre de 2026</span>
+          <div class="qn-tooltip">Consulta el listado vigente de proveedores de materiales de construcción y gestores de residuos de construcción y demolición (RCD).</div>
+        </a>
+        <a class="quicknav-item qn-wide" href="https://idu.maps.arcgis.com/apps/dashboards/bd4d6ba4fdf549b6b3e39a1d70f25dc9" target="_blank" rel="noopener" style="--accent:var(--za);--accent-l:var(--za-l);--accent-d:var(--za-d);--pill:var(--zpill)">
+          <div class="quicknav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.7-6.5-11A6.5 6.5 0 0 1 18.5 10c0 5.3-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.2"/></svg></div>
+          <b>Servicio Geográfico Módulo de Materiales de Construcción y Gestores de RCD</b>
+          <div class="qn-tooltip">Visualiza el directorio de materiales y RCD georreferenciado en un tablero interactivo.</div>
+        </a>
+        <a class="quicknav-item" href="javascript:void(0)" onclick="dirGo('formatos')" style="--accent:var(--za);--accent-l:var(--za-l);--accent-d:var(--za-d);--pill:var(--zpill)">
+          <div class="quicknav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2.5h9l4 4V21a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V3.5a1 1 0 0 1 1-1Z"/><path d="M14.5 2.5V7h4.5M8 12.5h8M8 16h8M8 9h4"/></svg></div>
+          <b>Formatos</b>
+          <div class="qn-tooltip">Descarga los formatos para inscribirte, renovar tu registro o reportar tu suministro de materiales y servicios de gestión de RCD.</div>
+        </a>
+        <a class="quicknav-item" href="javascript:void(0)" onclick="dirGo('hist')" style="--accent:var(--zs);--accent-l:var(--zs-l);--accent-d:var(--zs-d);--pill:#fff">
+          <div class="quicknav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="15" rx="2"/><path d="M3.5 9.5h17M8 4.5v3M16 4.5v3"/></svg></div>
+          <b>Versión histórica<small>Publicación del directorio</small></b>
+          <div class="qn-tooltip">Publicaciones quincenales anteriores del directorio, de 2016 a 2026.</div>
+        </a>
+      </div>
+    </div>
+<div id="directorio-formatos-level" style="display:none;flex-direction:column;flex:1 1 100%;width:100%;padding:30px 10px 0;">
+      <a class="lv-back" href="javascript:void(0)" onclick="dirGo('main')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="m15 6-6 6 6 6"/></svg>Volver</a>
+      <h3 class="dir-h">Formatos</h3>
+      <p class="dir-lead">Descargue los formatos del Módulo de Materiales y Gestores de RCD según el trámite que necesite realizar. Puede inscribirse en el directorio, renovar su registro y reportar su suministro de materiales y servicios de gestión de RCD.</p>
+      <div class="fmt-grid">
+        <div class="fmt-card">
+          <div class="fmt-top"><span class="fmt-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2.5h9l4 4V21a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V3.5a1 1 0 0 1 1-1Z"/><path d="M14.5 2.5V7h4.5M8 12.5h8M8 16h8M8 9h4"/></svg></span><span class="fmt-code">Formato FO-IC-07</span></div>
+          <h4>Inscripción o renovación en el directorio</h4>
+          <div class="fmt-actions">
+            <a class="fmt-dl" href="https://www.idu.gov.co/Archivos_Portal/2022/Transparencia/info-de-interes/siipviales/ambiental/01-enero/FOIC07-INSCRIPCION-O-RENOVACION-EN-EL-DIRECTORIO-AMBIENTAL-V-4.xlsx" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="m7.5 11 4.5 4.5 4.5-4.5"/><path d="M5 19.5h14"/></svg>Descargue aquí</a>
+          </div>
+        </div>
+        <div class="fmt-card">
+          <div class="fmt-top"><span class="fmt-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2.5h9l4 4V21a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V3.5a1 1 0 0 1 1-1Z"/><path d="M14.5 2.5V7h4.5M8 12.5h8M8 16h8M8 9h4"/></svg></span><span class="fmt-code">Formato FO-IC-06</span></div>
+          <h4>Reporte de suministro de materiales y servicios de gestión de RCD</h4>
+          <div class="fmt-actions">
+            <a class="fmt-dl" href="https://www.idu.gov.co/Archivos_Portal/2022/Transparencia/info-de-interes/siipviales/ambiental/01-enero/FOIC06-REPORTE-DE-SUMINISTRO-DE-MATERIALES-DIPOSICION-O-APROVECHAMIENTO-V-1.0.xls" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="m7.5 11 4.5 4.5 4.5-4.5"/><path d="M5 19.5h14"/></svg>Descargue aquí</a>
+            <a class="fmt-video" href="https://youtu.be/ztVUTZpcOA4?si=ilNl1GkfT5mETPZM" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg>Ver video instructivo</a>
+          </div>
+        </div>
+      </div>
+    </div>
+<div id="directorio-hist-level" style="display:none;flex-direction:column;flex:1 1 100%;width:100%;padding:30px 10px 0;">
+      <a class="lv-back" href="javascript:void(0)" onclick="dirGo('main')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="m15 6-6 6 6 6"/></svg>Volver</a>
+      <h3 class="dir-h">Publicaciones históricas del Directorio de Materiales, Construcción y Conservación</h3>
+      <p class="dir-lead">Consulta las versiones anteriores del Directorio de Materiales, Construcción y Conservación. Selecciona un año para ver la publicación disponible.</p>
+      <div class="hist-years" id="directorio-hist-years-list"></div>
+    </div>
+<div class="dir-contact" id="directorio-contact">
+      <div class="dc-left">
+        <h4>Información y contacto</h4>
+        <p class="dc-mod">Módulo de Materiales de Construcción y Gestores de RCD</p>
+        <a class="dc-mail" href="mailto:directorio.proveedores@idu.gov.co">directorio.proveedores@idu.gov.co</a>
+        <p class="dc-dir">Dirección Técnica de Inteligencia de Negocio e Innovación (DTINI)</p>
+      </div>
+      <div class="dc-right">
+        <p>Para inscribirse o renovar su registro en el Directorio de Proveedores, puede presentar su solicitud a través del canal de radicación virtual del IDU.</p>
+        <a class="dc-btn" href="https://www.idu.gov.co/page/canal-radicacion-de-correspondencia" target="_blank" rel="noopener">Radicar solicitud en línea<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4 10.5 13.5"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a>
+      </div>
     </div>
   </div>
 </div>
@@ -1333,20 +1483,111 @@
     document.getElementById('chapter-docs-list').innerHTML = docsHtml;
   };
 
-  var PRECIOS_HIST = {
-    precios: {
-      label: 'Precios de Referencia',
-      years: (function(){ var a=[]; for(var y=2026;y>=2013;y--) a.push(y); return a; })()
-    },
-    fuentes: {
-      label: 'Fuentes Estudios de Mercado',
-      years: [2026, 2025, 2024]
-    },
-    pot: {
-      label: 'Costos Estimados Franjas Funcionales POT',
-      years: (function(){ var a=[]; for(var y=2026;y>=2018;y--) a.push(y); return a; })()
+  // ===== Información histórica: Precios de Referencia · Fuentes Estudios de Mercado · Costos Estimados Franjas Funcionales POT =====
+  // Cada año lista TODAS sus publicaciones, tomadas del sitio actual del IDU (SIIPVIALES · componente económico).
+  // Opción POT 190 / POT 555: dejar SHOW_POT555 = true para mostrarla; false para ocultarla mientras el equipo define si queda de una vez.
+  var SHOW_POT555 = true;
+  var IDU_FILES = 'https://www.idu.gov.co/Archivos_Portal/';
+  var DL_ICON = '<svg class="ed-dl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="m7.5 11 4.5 4.5 4.5-4.5"/><path d="M5 19.5h14"/></svg>';
+
+  var PRECIOS_HIST = {"precios":{"label":"Precios de Referencia","data":{"2026":[["Visor de Precios Unitarios de Referencia 2026-I Fase I","2026/transparencia/inf-de-interes/siipviales/economico/07-julio/1A.%20Visor_BPR_2026-I_Fase_I_29-07-2026.xlsx"],["Visor de Precios Unitarios de Referencia 2025-I Fase II más M.O. 2026","2026/transparencia/inf-de-interes/siipviales/economico/05-mayo/1A.%20Visor_BPR_2025-I_Fase-II_MO_2026_19-05-2026.xlsx"]],"2025":[["Visor de Precios Unitarios de Referencia 2025-I Fase II + M.O. Ley 2101 de 2021","2025/transparencia/inf-de-interes/siipviales/economico/11-noviembre/1A.%20Visor_BPR_2025-I_Fase-II_MO_Ley_25-11-2025.xlsx"],["Visor de Precios Unitarios de Referencia 2025-I Fase I","2025/transparencia/inf-de-interes/siipviales/economico/06-junio/1A.%20Visor_BPR_2025-I_Fase-I_27-06-2025.xlsx"],["Precios Unitarios de Referencia 2024-I Fase II + M.O. 2025","2025/transparencia/inf-de-interes/siipviales/economico/04-abril/1A.%20Visor_BPR_2024-I_Fase-II_MO_2025_27-03-2025.xlsx"]],"2024":[["Visor de Precios Unitarios de Referencia 2024-I Fase II","2024/Transparencia/inf-de-interes/siipviales/economico/12-diciembre/-1A-Visor-de-Precios-Unitarios-de-Referencia-2024-I-Fase-II%20_23-12-2024.xlsx"],["Precios Unitarios de Referencia 2024-I Fase I + Mano de obra Ley 2101 de 2021","2024/Transparencia/inf-de-interes/siipviales/economico/09-septiembre/1-Visor-de-Precios-Unitarios-de-Referencia-2024-I-Fase-I%20_26-08-2024.xlsx"],["Visor de Precios Unitarios de Referencia 2024-I Fase I","2024/Transparencia/inf-de-interes/siipviales/economico/07-julio/1-Visor-de-Precios-Unitarios-de-Referencia-2024-I-Fase-I_16-07-2024.xlsx"],["Precios Unitarios de Referencia 2023-I Fase II + M.O. 2024","2024/Transparencia/inf-de-interes/siipviales/economico/05-mayo/1-Visor-de-Precios-Unitarios-de-Referencia-2023-I-Fase-II%20_27-05-2024.xlsx"]],"2023":[["Precios Unitarios de Referencia 2023-I Fase II + M.O. Ley 2101 de 2021","2023/Transparencia/informacion-de-interes/siipviales/economico/12-diciembre/1_A-Visor-de-Precios-Unitarios-de-Referencia-2023-I-Fase-II-21-12-2023.xlsx"],["Precios Unitarios de Referencia 2023-I Fase I","2023/Transparencia/informacion-de-interes/siipviales/economico/07-julio/1_A-Visor-de-Precios-Unitarios-de-Referencia-2023-I-Fase%20I%20-18_07_2023.xlsx"],["Precios Unitarios de Referencia 2022-I + M.O. 2023","2023/Transparencia/informacion-de-interes/siipviales/economico/03-marzo/1_A-Visor-Precios-Unitarios-de-Referencia-2022-I%20MO%202023_2_03_2023.xlsx"]],"2022":[["Precios Unitarios de Referencia 2022-I","2022/Transparencia/info-de-interes/siipviales/economico/07-julio/1_A-Visor-Precios-Unitarios-de-Referencia-2022-I-06_01_2023%20(1).xlsx"],["Precios Unitarios de Referencia 2021-I + Mano de obra 2022","2022/Transparencia/info-de-interes/siipviales/economico/07-julio/8-Act-Visor-Precios-Unitarios-de-Referencia_2021_I%20MO_2022.xlsx"]],"2021":[["Precios Unitarios de Referencia 2021-I","2022/Transparencia/info-de-interes/siipviales/economico/03-marzo/Precios-Unitarios-de-Referencia-2021-I-22%20dic.xlsx"],["Precios Unitarios de Referencia 2020-II + Mano de Obra 2021","2021/Transparencia/Info-de-interes/Siipviales/Economico/08-agosto/Precios-Unitarios-de-Referencia-2020-II-Mano-de-Obra-2021-26-Agosto-2021.xlsx"]],"2020":[["Precios Unitarios de Referencia 2020-I","2020/Transparencia/Informaci%C3%B3n_de_Interes/Siipviales/Economico/12_Diciembre/Precios-Unitarios-de-Referencia-2020-I-28-Diciembre-2020.xlsx"],["Precios Unitarios de Referencia 2019-II + Mano de Obra 2020","2020/Transparencia/Informaci%C3%B3n_de_Interes/Siipviales/Economico/09-septiembre/Precios_Unitarios_de_Referencia_%202019%20II_Mano_de_Obra_2020_24_septiembre_2020.xlsx"]],"2019":[["Precios Unitarios de Referencia 2019-II","2019/Transparencia/lnformacion%20de%20interes/Siipviales/Economico/12_diciembre/Precios_Unitarios_de_Referencia_%202019%20II_%2031_diciembre_2019.xlsx"],["Precios Unitarios de Referencia 2019-I","2019/Transparencia/lnformacion%20de%20interes/Siipviales/Economico/12_diciembre/Precios_Unitarios_de_Referencia_%202019%20I_%2027_diciembre_2019.xlsx"],["Precios Unitarios de Referencia 2018-II + Mano de Obra 2019","2019/Transparencia/lnformacion%20de%20interes/Siipviales/Economico/07_Julio/Precios_Unitarios_de_Referencia_2018_II_Mano%20de%20Obra%202019%20_%202_Julio_2019.xlsx"]],"2018":[["Precios Unitarios de Referencia 2018-II","2019/Transparencia/lnformacion%20de%20interes/Siipviales/Economico/03_Marzo/Precios_Unitarios_de_Referencia_2018_II%20(2).xlsx"],["Precios Unitarios de Referencia 2018-I","2019/Transparencia/lnformacion%20de%20interes/Siipviales/Economico/03_Marzo/Precios_Unitarios_de_Referencia_2018_I_21_Dic_2018.xlsx"],["Precios Unitarios de Referencia 2017 + Mano de Obra 2018","2018/Transparencia/Informacion%20de%20interes/siipviales/06_Junio/Precios_Unitarios_de_Referencia_2017_Mano_de_Obra_2018_21_Junio.xlsm"]],"2017":[["Precios Unitarios de Referencia 2017-II","2017/PORTAL%20WEB%20IDU/SIIPVIALES/ECON%C3%93MICO/PORTAFOLIO/0007.%20Precios%20Unitarios%20de%20Referencia%202017%20-%20II%20Semestre%20(26.12.17).xlsm"],["Precios Unitarios de Referencia 2016-II + Mano de Obra 2017","Transparencia/Informacion%20de%20interes/SIIPVIALES/Economico/Portafolio/2018/03_Marzo/180306_DIRECTORIO_PROVEEDORES_DE_INSUMOS_2017.xlsx"]],"2016":[["Precios Unitarios de Referencia 2016 - II Semestre (21.11.17)","2017/PORTAL%20WEB%20IDU/SIIPVIALES/ECON%C3%93MICO/PORTAFOLIO/0005.%20Precios%20Unitarios%20de%20Referencia%202016%20-%20II%20Semestre%20(21.11.17).xlsm"],["Precios Unitarios de Referencia 2016 - II Semestre","Transparencia/Informacion%20de%20interes/SIIPVIALES/Economico/Portafolio/2017/02%20visor__precios_unitarios_2016_II_Semestre_Enero_2017%20(1).xlsm"],["Precios Unitarios de Referencia 2016 - I Semestre","Transparencia/Informacion%20de%20interes/SIIPVIALES/Economico/Portafolio/2017/09%20Septiembre/Sistema%20de%20informaci%C3%B3n%20de%20precios%202016/03%20visor_precios_unitarios_(2016_I_Semestre)_dic.xlsm"]],"2015":[["Precios Unitarios de Referencia 2015 - II Semestre","Transparencia/Informacion%20de%20interes/SIIPVIALES/Economico/Portafolio/2017/09%20Septiembre/Documentos%20Historicos/01%20visor_precios_unitarios_(2015_II_Semestre).xlsm"],["Precios Unitarios de Referencia 2015 - I Semestre","Transparencia/Informacion%20de%20interes/SIIPVIALES/Economico/Portafolio/2017/09%20Septiembre/Documentos%20Historicos/02_visor__precios_unitarios_2015_ISemestre_.xlsm"],["Precios Unitarios de Referencia 2014-II y Mano de Obra 2015 Enero","Transparencia/Informacion%20de%20interes/SIIPVIALES/Economico/Portafolio/2017/09%20Septiembre/Documentos%20Historicos/03%20visor_precios_unitarios_2015_(14_Julio)_(2).xlsm"]],"2014":[["Precios Unitarios de Referencia 2014 Visor","Transparencia/Informacion%20de%20interes/SIIPVIALES/Economico/Portafolio/2017/12%20Diciembre/visor_precios_unitarios_2014%20(26%20Diciembre%202014).xlsx"],["Tarifas 2014 Visor","Transparencia/Informacion%20de%20interes/SIIPVIALES/Economico/Portafolio/2017/09%20Septiembre/Documentos%20Historicos/05%20_TARIFAS_MANO_DE_OBRA_2014_V4.xlsx"]],"2013":[["Listado de precios de insumos topes","Transparencia/Informacion%20de%20interes/SIIPVIALES/Economico/Portafolio/2017/02_listado_precios_insumos_topes_2013.pdf"],["Tarifas de Profesionales para Consultoría","Transparencia/Informacion%20de%20interes/SIIPVIALES/Economico/Portafolio/2017/09%20Septiembre/Base%20de%20Datos%202013/03%20tarifas_profesionales_consultoria_ene2013.pdf"]]}},"fuentes":{"label":"Fuentes Estudios de Mercado","data":{"2026":[["Fuente de estudio de mercado 2026-I Fase I","2026/transparencia/inf-de-interes/siipviales/economico/10-octubre/Visor_Fuente_de_estudio_de_mercado_2026-I_Fase_I.xlsx"]],"2025":[["Visor directorio de proveedores de cotizaciones 2025-I Fase II","2026/transparencia/inf-de-interes/siipviales/economico/06-junio/Visor_directorio_de_proveedores_de_cotizaciones_2025-I_Fase_II.xlsx"],["Visor directorio de proveedores de cotizaciones 2025-I Fase I","2025/transparencia/inf-de-interes/siipviales/economico/08-agosto/Visor-directorio-de-proveedores-de-cotizaciones-2025-I%20Fase-I.xlsx"]],"2024":[["Directorio de proveedores 2024-I","2024/Transparencia/inf-de-interes/siipviales/economico/09-septiembre/Visor-directorio-de-proveedores-de-cotizaciones-2024-I.xlsx"],["Directorio de proveedores 2023-I Fase II","2024/Transparencia/inf-de-interes/siipviales/economico/09-septiembre/DIRECTORIO_PROV_DE_COTIZACIONES%20_2023I_FII.xlsm"],["Directorio de proveedores 2023","2023/Transparencia/informacion-de-interes/siipviales/economico/11-noviembre/DIRECTORIO_PROV_DE_COTIZACIONES%20_2023I_FII.xlsm"]],"2023":[["Directorio de proveedores 2023 Fase II","2023/Transparencia/informacion-de-interes/siipviales/economico/11-noviembre/DIRECTORIO_PROV_DE_COTIZACIONES%20_2023I_FII.xlsm"],["Directorio de proveedores 2023-I","2023/Transparencia/informacion-de-interes/siipviales/economico/06-junio/DIRECTORIO_PROV_DE_COTIZACIONES%20_2022_I%20y%20ACT%202023-I%20FI_%205%20ABRIL%202023.xlsm"],["Directorio de proveedores 2022-I","2022/Transparencia/info-de-interes/siipviales/economico/11-noviembre/DIRECTORIO_PROVEEDORES_DE_COTIZACIONES%20_2022_I_29_NOVIEMBRE_2022.xlsm"]],"2022":[["Directorio de proveedores 2022-I","2022/Transparencia/info-de-interes/siipviales/economico/11-noviembre/DIRECTORIO_PROVEEDORES_DE_COTIZACIONES%20_2022_I_29_NOVIEMBRE_2022.xlsm"],["Directorio de Proveedores 2021-I","2021/Transparencia/Info-de-interes/Siipviales/Economico/10-octubre/DIRECTORIO_PROVEEDORES_DE_COTIZACIONES%20_2021_20211015.xlsm"]],"2021":[["Directorio de Proveedores 2021-I","2021/Transparencia/Info-de-interes/Siipviales/Economico/10-octubre/DIRECTORIO_PROVEEDORES_DE_COTIZACIONES%20_2021_20211015.xlsm"],["Directorio de Proveedores 2020-II","2021/Transparencia/Info-de-interes/Siipviales/Economico/06-Junio/DIRECTORIO_PROVEEDORES_DE_INSUMOS%20_2020-II_31_MAYO_2021.xlsm"]],"2020":[["Directorio de Proveedores 2020-I","2021/Transparencia/Info-de-interes/Siipviales/Economico/01-Enero/DIRECTORIO-PROVEEDORES-DE-INSUMOS-2020-I%2019-Agosto-2020.xlsm"],["Directorio de Proveedores 2019-II","2020/Transparencia/Informaci%C3%B3n_de_Interes/Siipviales/Economico/01_Enero/DIRECTORIO_PROVEEDORES_DE_INSUMOS%20_2019-II_2.xlsm"]],"2019":[["Directorio de Proveedores 2019-II","2020/Transparencia/Informaci%C3%B3n_de_Interes/Siipviales/Economico/01_Enero/DIRECTORIO_PROVEEDORES_DE_INSUMOS%20_2019-II.xlsm"],["Directorio de Proveedores 2019-I","2019/Transparencia/lnformacion%20de%20interes/Siipviales/Economico/08_Agosto/DIRECTORIO_PROVEEDORES_DE_INSUMOS%20_2019-I.xlsm"],["Directorio de Proveedores 2018-II","2019/Transparencia/lnformacion%20de%20interes/Siipviales/Economico/03_Marzo/VISOR_DIRECTORIO_PROVEEDORES_2018-II%20(1).xlsx"]],"2018":[["Directorio de Proveedores 2018-II","2019/Transparencia/lnformacion%20de%20interes/Siipviales/Economico/03_Marzo/VISOR_DIRECTORIO_PROVEEDORES_2018-II%20(1).xlsx"],["Directorio de Proveedores 2018-I","2019/Transparencia/lnformacion%20de%20interes/Siipviales/Economico/03_Marzo/180620_DIRECTORIO_PROVEEDORES_DE_INSUMOS_CUADRO_GRUPOS_2018_I_Versi%C3%B3n_Final.xlsx"],["Directorio de Proveedores de precios 2017","Transparencia/Informacion%20de%20interes/SIIPVIALES/Economico/Portafolio/2018/03_Marzo/180306_DIRECTORIO_PROVEEDORES_DE_INSUMOS_2017.xlsx"]],"2017":[["Directorio de Proveedores de precios 2017","Transparencia/Informacion%20de%20interes/SIIPVIALES/Economico/Portafolio/2018/03_Marzo/180306_DIRECTORIO_PROVEEDORES_DE_INSUMOS_2017.xlsx"],["Directorio de Proveedores de Precios 2016-II","Transparencia/Informacion%20de%20interes/SIIPVIALES/Economico/Portafolio/2017/01_DIRECTORIO_PROVEEDORES_2016_II_(15).xlsx"]],"2016":[["Directorio de Proveedores de Precios 2016-II","Transparencia/Informacion%20de%20interes/SIIPVIALES/Economico/Portafolio/2017/01_DIRECTORIO_PROVEEDORES_2016_II_(15).xlsx"]],"2015":[["Directorio de Proveedores de Precios 2015-II","Transparencia/Informacion%20de%20interes/SIIPVIALES/Economico/Portafolio/2017/09%20Septiembre/Fuentes%20de%20informaci%C3%B3n/03%20DIRECTORIO%20PROVEEDORES%202015%20DICIEMBRE%20(VF).xlsx"]],"2013":[["Listado de Firmas que cotizan para el IDU","Transparencia/Informacion%20de%20interes/SIIPVIALES/Economico/Portafolio/2017/09%20Septiembre/Base%20de%20Datos%202013/04%20listadofirmasquecotizanalidujunio2013.pdf"]]}},"pot":{"label":"Costos Estimados Franjas Funcionales POT","data":{"2026":[["Franjas Funcionales POT 190 Construcción - APU Base 2026-I Fase I","2026/transparencia/inf-de-interes/siipviales/perfiles-viales-POT/1P_P_Viales_POT_190_Constr_APU_BD_2026-I_Fase_I_10-06-2026.xls"],["Franjas Funcionales POT 190 Construcción - APU Base 2025-I Fase II + M.O. 2026","2026/transparencia/inf-de-interes/siipviales/perfiles-viales-POT/1P-Editable_P-Viales_POT_190_Constr_APUS-BD_2025_I-Fase-II_MO_2026_20-02-2026.xls"],["Franjas Funcionales POT 190 Construcción - APU Base 2025-I Fase II + M.O. Ley 2101 de 2021","2025/transparencia/inf-de-interes/siipviales/perfiles-viales-POT/Perfiles_Viales_POT_190_Constr_APU_BD_2025-I-Fase_II_Mas_MO_Ley_2102_del_2021_21-08-2025.xls"]],"2025":[["Franjas Funcionales POT 190 Construcción - APU Base 2025-I Fase II + M.O. Ley 2101 de 2021","2025/transparencia/inf-de-interes/siipviales/perfiles-viales-POT/Perfiles_Viales_POT_190_Constr_APU_BD_2025-I-Fase_II_Mas_MO_Ley_2102_del_2021_21-08-2025.xls"],["Franjas Funcionales POT 190 Construcción - APU Base 2025-I Fase I","2025/transparencia/inf-de-interes/siipviales/perfiles-viales-POT/1P-Editable-P-Viales_POT_190-Constr-APU-BD_2025_I-Fase-I%20_22-05-2025.xls"],["Franjas Funcionales POT 190 Construcción - APU Base 2024-I Fase II + M.O. 2025","2025/transparencia/inf-de-interes/siipviales/perfiles-viales-POT/Perfiles_Viales_POT_190_Constr_APU_BD_2024-I_Fase_II_MO_2025.xls"],["Franjas Funcionales POT 190 Construcción - APU Base 2024-I Fase II","2024/Transparencia/inf-de-interes/siipviales/perfiles-viales-POT/1A-EDITABLE-P-VIALES-POT-190-CONSTR-APUS-BD-2024-I-FASE-II-12-11-2024.xlsm"]],"2024":[["Franjas Funcionales POT 190 Construcción - APU Base 2024-I Fase II","2024/Transparencia/inf-de-interes/siipviales/perfiles-viales-POT/1A-EDITABLE-P-VIALES-POT-190-CONSTR-APUS-BD-2024-I-FASE-II-12-11-2024.xlsm"],["Franjas Funcionales POT 190 Construcción - APU Base 2023-II + M.O. 2024","2022/Transparencia/info-de-interes/siipviales/perfiles-viales-POT/P_VIALES_POT_190%20CONSTR._APUS%20BD_2023_I%20FASE%20II%20AJUSTADO%2018-12-2023.xlsm"]],"2023":[["Franjas Funcionales POT 190 Construcción - APU Base 2022-I + M.O. 2023","2024/Transparencia/inf-de-interes/siipviales/economico/01-enero/20230513-EDITABLE-P_VIALES_POT_190%20CONSTR_APUS%20BD_2022_I-M-DE-O-2023.xlsm"]],"2022":[["Franjas Funcionales POT 190 Construcción - APUS BDPR 2022-I","2022/Transparencia/info-de-interes/siipviales/perfiles-viales-POT/P_VIALES_POT_190%20CONSTR_APUS%20BD_2022_I_ET%20GENERALES%20IDU-EXCEL_PUBLICACION.xlsm"],["Franjas Funcionales POT 190 - Base de datos de precios de referencia 2021-I + Mano de obra 2022","2021/Transparencia/Info-de-interes/Siipviales/perfiles-viales-POT/10-octubre/2021_VIALES_POT_CONSTR_APUS%20BD_2021_I-ET2011-EXCEL-VF-PUBLICACION.xlsm"]],"2021":[["Franjas Funcionales POT 190 Construcción 2021-I","2021/Transparencia/Info-de-interes/Siipviales/perfiles-viales-POT/10-octubre/2021_VIALES_POT_CONSTR_APUS%20BD_2021_I-ET2011-EXCEL-VF-PUBLICACION.xlsm"],["Franjas Funcionales POT Construcción 2020-II + Mano de obra 2021","2021/Transparencia/Info-de-interes/Siipviales/perfiles-viales-POT/03-marzo/P-VIALES-POT-CONSTR-BD-2020-II-MO-2021-ET2011-210329-PUBLICACION.xlsm"]],"2020":[["Visor Franjas Funcionales POT 2020-I (Construcción)","2020/Transparencia/Informaci%C3%B3n_de_Interes/Siipviales/Perfiles_Viales_POT/12-diciembre/20201228-P-VIALES-POT-CONSTR-BD-2020-I%20-ET2011-VERSION-FINAL.xlsm"]],"2019":[["Visor Franjas Funcionales POT 2019-I (Construcción)","2019/Transparencia/lnformacion%20de%20interes/Siipviales/Perfiles%20Viales%20POT/Perfiles_Viales_POT_/PERFILES_VIALES_POT_CONSTRUCCION_BD_2019_I.xlsm"]],"2018":[["Visor Franjas Funcionales POT 2018-II y Mano de Obra 2019 (Construcción)","2019/Transparencia/lnformacion%20de%20interes/Siipviales/Perfiles%20Viales%20POT/Perfiles_Viales_POT_/PERFILES_VIALES_POT_CONSTRUCCION_BD%202018-II%20Y%20MANO%20DE%20OBRA%202019_.xlsm"],["Visor Franjas Funcionales POT 2018-I (Construcción)","2019/Transparencia/lnformacion%20de%20interes/Siipviales/Perfiles%20Viales%20POT/Perfiles_Viales_POT_/PERFILES_VIALES_POT_CONSTRUCCION_BD%202018-I.xlsx"]]}}};
+
+  function histCount(n) { return n + (n === 1 ? ' publicación' : ' publicaciones'); }
+  function histYearsOf(cat) { return Object.keys(cat.data).sort(function(a, b) { return b - a; }); }
+
+  // Directorio · publicaciones anteriores (quincenales), tomadas del sitio actual del IDU (SIIPVIALES · componente ambiental).
+  // Cada año va de la publicación más reciente a la más antigua. Cada ítem: [texto, ruta relativa a IDU_FILES (o dirección completa)].
+  var DIRECTORIO_HIST = {"label":"Directorio de Materiales, Construcción y Conservación","data":{"2026":[["Publicación 31 de octubre de 2026","2026/transparencia/inf-de-interes/siipviales/ambiente/10-octubre/PUBLICACION-31-DE-OCTUBRE-2026.xlsx"],["Publicación 15 de octubre de 2026","2026/transparencia/inf-de-interes/siipviales/ambiente/10-octubre/PUBLICACION-15-DE-OCTUBRE-2026.xlsx"],["Publicación 30 de septiembre de 2026","2026/transparencia/inf-de-interes/siipviales/ambiente/09-septiembre/PUBLICACION-30-DE-SEPTIEMBRE-2026.xlsx"],["Publicación 15 de septiembre de 2026","2026/transparencia/inf-de-interes/siipviales/ambiente/09-septiembre/PUBLICACION-15-DE-SEPTIEMBRE-2026.xlsx"],["Publicación 31 de agosto de 2026","2026/transparencia/inf-de-interes/siipviales/ambiente/08-agosto/PUBLICACION-31-DE-AGOSTO-2026.xlsx"],["Publicación 15 de agosto de 2026","2026/transparencia/inf-de-interes/siipviales/ambiente/08-agosto/PUBLICACION-15-DE-AGOSTO-2026.xlsx"],["Publicación 31 de julio de 2026","2026/transparencia/inf-de-interes/siipviales/ambiente/08-agosto/PUBLICACION-31-DE-JULIO-2026.xlsx"],["Publicación 15 de julio de 2026","2026/transparencia/inf-de-interes/siipviales/ambiente/07-julio/PUBLICACION-15-de-JULIO-2026.xlsx"],["Publicación 30 de junio de 2026","2026/transparencia/inf-de-interes/siipviales/ambiente/06-junio/PUBLICACION-30-de-JUNIO-2026.xlsx"],["Publicación 15 de junio de 2026","2026/transparencia/inf-de-interes/siipviales/ambiente/06-junio/PUBLICACION-15-de-JUNIO-2026.xlsx"],["Publicación 31 de mayo de 2026","2026/transparencia/inf-de-interes/siipviales/ambiente/05-mayo/PUBLICACION-31-de-MAYO-2026.xlsx"],["Publicación 15 de mayo de 2026","2026/transparencia/inf-de-interes/siipviales/ambiente/05-mayo/PUBLICACION-15-de-MAYO-2026.xlsx"],["Publicación 30 de abril de 2026","2026/transparencia/inf-de-interes/siipviales/ambiente/abril-04/PUBLICACION-30-de-Abril-2026.xlsx"],["Publicación 15 de abril de 2026","2026/transparencia/inf-de-interes/siipviales/ambiente/abril-04/PUBLICACION-15-de-Abril-2026.xlsx"],["Publicación 31 de marzo de 2026","2026/transparencia/inf-de-interes/siipviales/ambiente/abril-04/PUBLICACION-31-de-Marzo-2026.xlsx"],["Publicación 15 de marzo de 2026","2026/transparencia/inf-de-interes/siipviales/ambiente/03-marzo/PUBLICACION-15-de-Marzo-2026.xlsx"],["Publicación 28 de febrero de 2026","2026/transparencia/inf-de-interes/siipviales/ambiente/02-febrero/PUBLICACION-28-de-Febrero-2026.xlsx"],["Publicación 15 de febrero de 2026","2026/transparencia/inf-de-interes/siipviales/ambiente/02-febrero/PUBLICACION-15-de-Febrero-2026.xlsx"],["Publicación 31 de enero de 2026","2026/transparencia/inf-de-interes/siipviales/ambiente/PUBLICACION-31-ENERO-2026.xlsx"],["Publicación 15 de enero de 2026","2026/transparencia/inf-de-interes/siipviales/ambiente/PUBLICACION-15-ENERO-2026.xlsx"]],"2025":[["Publicación 31 de diciembre de 2025","2025/transparencia/inf-de-interes/siipviales/ambiente/PUBLICACION-31-DICIEMBRE-2025.xlsx"],["Publicación 15 de diciembre de 2025","2025/transparencia/inf-de-interes/siipviales/ambiente/PUBLICACION-15-DICIEMBRE-2025.xlsx"],["Publicación 30 de noviembre de 2025","2025/transparencia/inf-de-interes/siipviales/ambiente/PUBLICACION-30-NOVIEMBRE-2025%20(3).xlsx"],["Publicación 15 de noviembre de 2025","2025/transparencia/inf-de-interes/siipviales/ambiente/PUBLICACION-15-NOVIEMBRE-2025.xlsx"],["Publicación 31 de octubre de 2025","2025/transparencia/inf-de-interes/siipviales/ambiente/PUBLICACION-31-OCTUBRE-2025.xlsx"],["Publicación 15 de octubre de 2025","2025/transparencia/inf-de-interes/siipviales/ambiente/PUBLICACION-15-OCTUBRE-2025.xlsx"],["Publicación 30 de septiembre de 2025","2025/transparencia/inf-de-interes/siipviales/ambiente/PUBLICACION-30-SEPTIEMBRE-2025.xlsx"],["Publicación 15 de septiembre de 2025","2025/transparencia/inf-de-interes/siipviales/ambiente/PUBLICACION-15-SEPTIEMBRE-2025.xlsx"],["Publicación 31 de agosto de 2025","2025/transparencia/inf-de-interes/siipviales/ambiente/PUBLICACION-31-AGOSTO-2025.xlsx"],["Publicación 31 de julio de 2025","2025/transparencia/inf-de-interes/siipviales/ambiente/PUBLICACION-31-JULIO-2025.xlsx"],["Publicación 15 de julio de 2025","2025/transparencia/inf-de-interes/siipviales/ambiente/PUBLICACION-15-JULIO-2025.xlsx"],["Publicación 30 de junio de 2025","2025/transparencia/inf-de-interes/siipviales/ambiente/PUBLICACION-30-JUNIO-2025.xlsx"],["Publicación 15 de junio de 2025","2025/transparencia/inf-de-interes/siipviales/ambiente/PUBLICACION-15-JUNIO-2025.xlsx"],["Publicación 31 de mayo de 2025","2025/transparencia/inf-de-interes/siipviales/ambiente/PUBLICACION-31-MAYO-2025.xlsx"],["Publicación 15 de mayo de 2025","2025/transparencia/inf-de-interes/siipviales/ambiente/PUBLICACION-15-MAYO-2025.xlsx"],["Publicación 30 de abril de 2025","2025/transparencia/inf-de-interes/siipviales/ambiente/PUBLICACION-30-ABRIL-2025.xlsx"],["Publicación 15 de abril de 2025","2025/transparencia/inf-de-interes/siipviales/ambiente/PUBLICACION-15-ABRIL-2025.xlsx"],["Publicación 31 de marzo de 2025","2025/transparencia/inf-de-interes/siipviales/ambiente/PUBLICACION-31-MARZO-2025.xlsx"],["Publicación 15 de marzo de 2025","2025/transparencia/inf-de-interes/siipviales/ambiente/PUBLICACION-15-MARZO-2025.xlsx"],["Publicación 28 de febrero de 2025","2025/transparencia/inf-de-interes/siipviales/ambiente/PUBLICACI%C3%93N-28-FEBRERO-2025.xlsx"],["Publicación 15 de febrero de 2025","2025/transparencia/inf-de-interes/siipviales/ambiente/PUBLICACION-15-FEBRERO-2025.xlsx"],["Publicación 31 de enero de 2025","2025/transparencia/inf-de-interes/siipviales/ambiente/PUBLICACION-31-ENERO-2025.xlsx"],["Publicación 15 de enero de 2025","2025/transparencia/inf-de-interes/siipviales/ambiente/PUBLICACION-15-ENERO-2025.xlsx"]],"2024":[["Publicación 31 de diciembre de 2024","2024/Transparencia/inf-de-interes/siipviales/ambiental/PUBLICACION-31-DICIEMBRE%202024.xlsx"],["Publicación 15 de diciembre de 2024","2024/Transparencia/inf-de-interes/siipviales/ambiental/PUBLICACION-15-DICIEMBRE-2024.xlsx"],["Publicación 30 de noviembre de 2024","2024/Transparencia/inf-de-interes/siipviales/ambiental/PUBLICACION-30-NOVIEMBRE-2024.xlsx"],["Publicación 15 de noviembre de 2024","2024/Transparencia/inf-de-interes/siipviales/ambiental/PUBLICACION-15-NOVIEMBRE-2024.xlsx"],["Publicación 31 de octubre de 2024","2024/Transparencia/inf-de-interes/siipviales/ambiental/PUBLICACION-31-OCTUBRE-2024-.xlsx"],["Publicación 15 de octubre de 2024","2024/Transparencia/inf-de-interes/siipviales/ambiental/PUBLICACION-15-OCTUBRE-2024.xlsx"],["Publicación 30 de septiembre de 2024","2024/Transparencia/inf-de-interes/siipviales/ambiental/-PUBLICACION-30-SEPTIEMBRE-2024.xlsx"],["Publicación 15 de septiembre de 2024","2024/Transparencia/inf-de-interes/siipviales/ambiental/PUBLICACION-15-SEPTIEMBRE-2024.xlsx"],["Publicación 31 de agosto de 2024","2024/Transparencia/inf-de-interes/siipviales/ambiental/PUBLICACION-31-AGOSTO-2024.xlsx"],["Publicación 15 de agosto de 2024","2024/Transparencia/inf-de-interes/siipviales/ambiental/PUBLICACION-15-AGOSTO-2024.xlsx"],["Publicación 31 de julio de 2024","2024/Transparencia/inf-de-interes/siipviales/ambiental/PUBLICACION-31-JULIO-2024.xlsx"],["Publicación 15 de julio de 2024","2024/Transparencia/inf-de-interes/siipviales/ambiental/PUBLICACION-15-JULIO-2024.xlsx"],["Publicación 30 de junio de 2024","2024/Transparencia/inf-de-interes/siipviales/ambiental/PUBLICACION-30-JUNIO-2024.xlsx"],["Publicación 15 de junio de 2024","2024/Transparencia/inf-de-interes/siipviales/ambiental/PUBLICACION-15-JUNIO-2024.xlsx"],["Publicación 31 de mayo de 2024","2024/Transparencia/inf-de-interes/siipviales/ambiental/PUBLICACION-31-MAYO-2024.xlsx"],["Publicación 15 de mayo de 2024","2024/Transparencia/inf-de-interes/siipviales/ambiental/PUBLICACION-15-MAYO-2024.xlsx"],["Publicación 30 de abril de 2024","2024/Transparencia/inf-de-interes/siipviales/ambiental/PUBLICACION-15-ABRIL-2024.xlsx"],["Publicación 15 de abril de 2024","2024/Transparencia/inf-de-interes/siipviales/ambiental/PUBLICACION-15-ABRIL-2024.xlsx"],["Publicación 31 de marzo de 2024","2024/Transparencia/inf-de-interes/siipviales/ambiental/PUBLICACION-31-MARZO-2024.xlsx"],["Publicación 15 de marzo de 2024","2024/Transparencia/inf-de-interes/siipviales/ambiental/PUBLICACION-15-MARZO-2024.xlsx"],["Publicación 29 de febrero de 2024","2024/Transparencia/inf-de-interes/siipviales/ambiental/PUBLICACION-29-FEBRERO-2024.xlsx"],["Publicación 15 de febrero de 2024","2024/Transparencia/inf-de-interes/siipviales/ambiental/PUBLICACION-15-FEBRERO-2024.xlsx"],["Publicación 31 de enero de 2024","2024/Transparencia/inf-de-interes/siipviales/ambiental/PUBLICACION-31-ENERO-2024.xlsx"],["Publicación 15 de enero de 2024","2024/Transparencia/inf-de-interes/siipviales/ambiental/PUBLICACION-15-ENERO-2024.xlsx"]],"2023":[["Publicación 31 de diciembre de 2023","2023/Transparencia/informacion-de-interes/siipviales/ambiental/12-diciembre/PUBLICACION-31-DICIEMBRE-2023.xlsx"],["Publicación 15 de diciembre de 2023","2023/Transparencia/informacion-de-interes/siipviales/ambiental/12-diciembre/PUBLICACION-30-NOVIEMBRE-2023.xlsx"],["Publicación 30 de noviembre de 2023","2023/Transparencia/informacion-de-interes/siipviales/ambiental/12-diciembre/PUBLICACION-30-NOVIEMBRE-2023.xlsx"],["Publicación 15 de noviembre de 2023","2023/Transparencia/informacion-de-interes/siipviales/ambiental/11-noviembre/PUBLICACION-15-NOVIEMBRE-2023.xlsx"],["Publicación 31 de octubre de 2023","2023/Transparencia/informacion-de-interes/siipviales/ambiental/10-octubre/PUBLICACION_31_OCTUBRE_2023_.xlsx"],["Publicación 15 de octubre de 2023","2023/Transparencia/informacion-de-interes/siipviales/ambiental/10-octubre/PUBLICACION-15-OCTUBRE-2023.xlsx"],["Publicación 30 de septiembre de 2023","2023/Transparencia/informacion-de-interes/siipviales/ambiental/09-septiembre/PUBLICACION-30-SEPTIEMBRE-2023.xlsx"],["Publicación 15 de septiembre de 2023","2023/Transparencia/informacion-de-interes/siipviales/ambiental/09-septiembre/PUBLICACION-15-SEPTIEMBRE-2023.xlsx"],["Publicación 31 de agosto de 2023","2023/Transparencia/informacion-de-interes/siipviales/ambiental/09-septiembre/PUBLICACION-31-AGOSTO-2023.xlsx"],["Publicación 15 de agosto de 2023","2023/Transparencia/informacion-de-interes/siipviales/ambiental/09-septiembre/PUBLICACION-15-AGOSTO-2023.xlsx"],["Publicación 31 de julio de 2023","2023/Transparencia/informacion-de-interes/siipviales/ambiental/09-septiembre/PUBLICACION-31-JULIO-2023%20.xlsx"],["Publicación 15 de julio de 2023","2023/Transparencia/informacion-de-interes/siipviales/ambiental/09-septiembre/PUBLICACION-15-JULIO-2023.xlsx"],["Publicación 30 de junio de 2023","2023/Transparencia/informacion-de-interes/siipviales/ambiental/06-junio/PUBLICACION-30-JUNIO-2023.xlsx"],["Publicación 15 de junio de 2023","2023/Transparencia/informacion-de-interes/siipviales/ambiental/06-junio/PUBLICACION-15-JUNIO-2023-.xlsx"],["Publicación 15 de mayo de 2023","2023/Transparencia/informacion-de-interes/siipviales/ambiental/05-mayo/PUBLICACION-15-MAYO-2023.xlsx"],["Publicación 30 de abril de 2023","2023/Transparencia/informacion-de-interes/siipviales/ambiental/04-abril/PUBLICACION-30-ABRIL-2023.xlsx"],["Publicación 15 de abril de 2023","2023/Transparencia/informacion-de-interes/siipviales/ambiental/03-marzo/PUBLICACION-31-MARZO-2023.xlsx"],["Publicación 31 de marzo de 2023","2023/Transparencia/informacion-de-interes/siipviales/ambiental/04-abril/PUBLICACION-15-ABRIL-2023.xlsx"],["Publicación 15 de marzo de 2023","2023/Transparencia/informacion-de-interes/siipviales/ambiental/03-marzo/PUBLICACION-15-MARZO-2023.xlsx"],["Publicación 28 de febrero de 2023","2023/Transparencia/informacion-de-interes/siipviales/ambiental/02-febrero/PUBLICACION-28-FEBRERO-2023.xlsx"],["Publicación 15 de febrero de 2023","2023/Transparencia/informacion-de-interes/siipviales/ambiental/02-febrero/PUBLICACION-15-FEBRERO-2023.xlsx"],["Publicación 30 de enero de 2023","2023/Transparencia/informacion-de-interes/siipviales/ambiental/02-febrero/PUBLICACION-31-ENERO-2023.xlsx"],["Publicación 15 de enero de 2023","2023/Transparencia/informacion-de-interes/siipviales/ambiental/02-febrero/PUBLICACION-15-ENERO-2023-1.xlsx"]],"2022":[["Publicación 31 de diciembre de 2022","2022/Transparencia/info-de-interes/siipviales/ambiental/12-diciembre/PUBLICACION-DEL-31-DE-DICIEMBRE-DE-2022-.xlsx"],["Publicación 15 de diciembre de 2022","2022/Transparencia/info-de-interes/siipviales/ambiental/12-diciembre/PUBLICACION-DEL-15-DE-DICIEMBRE-DE-2022.xlsx"],["Publicación 30 de noviembre de 2022","2022/Transparencia/info-de-interes/siipviales/ambiental/11-noviembre/PUBLICACION-DEL-30-DE-NOVIEMBRE-DE-2022.xlsx"],["Publicación 15 de noviembre de 2022","2022/Transparencia/info-de-interes/siipviales/ambiental/11-noviembre/PUBLICACION-DEL-15-DE-NOVIEMBRE-DE-2022.xlsx"],["Publicación 31 de octubre de 2022","2022/Transparencia/info-de-interes/siipviales/ambiental/11-noviembre/PUBLICACION-DEL-31-DE-OCTUBRE-DE-2022.xlsx"],["Publicación 15 de octubre de 2022","2022/Transparencia/info-de-interes/siipviales/ambiental/09-septiembre/PUBLICACION-DEL-30-DE-SEPTIEMBRE-DE-2022.xlsx"],["Publicación 30 de septiembre de 2022","2022/Transparencia/info-de-interes/siipviales/ambiental/09-septiembre/PUBLICACION-DEL-30-DE-SEPTIEMBRE-DE-2022.xlsx"],["Publicación 15 de septiembre de 2022","2022/Transparencia/info-de-interes/siipviales/ambiental/09-septiembre/PUBLICACION-DEL-15-DE-SEPTIEMBRE-DE-2022.xlsx"],["Publicación 31 de agosto de 2022","2022/Transparencia/info-de-interes/siipviales/ambiental/08-agosto/PUBLICACION-DEL-31-DE-AGOSTO-DE-2022.xlsx"],["Publicación 15 de agosto de 2022","2022/Transparencia/info-de-interes/siipviales/ambiental/08-agosto/PUBLICACION-DEL-15-DE-AGOSTO-DE-2022.xlsx"],["Publicación 31 de julio de 2022","2022/Transparencia/info-de-interes/siipviales/ambiental/08-agosto/PUBLICACION-DEL-31-DE-AGOSTO-DE-2022.xlsx"],["Publicación 15 de julio de 2022","2022/Transparencia/info-de-interes/siipviales/ambiental/08-agosto/PUBLICACION-DEL-15-DE-AGOSTO-DE-2022.xlsx"],["Publicación 31 de julio de 2022","2022/Transparencia/info-de-interes/siipviales/ambiental/07-julio/PUBLICACION-DEL-31-DE-JULIO-DE-2022.xlsx"],["Publicación 15 de julio de 2022","2022/Transparencia/info-de-interes/siipviales/ambiental/07-julio/PUBLICACION-DEL-15-DE-JULIO-DE-2022.xlsx"],["Publicación 30 de junio de 2022","2022/Transparencia/info-de-interes/siipviales/ambiental/06-junio/PUBLICACION-DEL-30-DE-JUNIO-DE-2022.xlsx"],["Publicación 31 de mayo de 2022","2022/Transparencia/info-de-interes/siipviales/ambiental/06-junio/PUBLICACION-DEL-31-DE-MAYO-DE-2022.xlsx"],["Publicación 15 de mayo de 2022","2022/Transparencia/info-de-interes/siipviales/ambiental/05-mayo/PUBLICACION-DEL-1-%20DE-MAYO-DE-2022.xlsx"],["Publicación 30 de abril de 2022","2022/Transparencia/info-de-interes/siipviales/ambiental/04-abril/PUBLICACION-DEL-30-DE-ABRIL-DE-2022.xlsx"],["Publicación 15 de abril de 2022","2022/Transparencia/info-de-interes/siipviales/ambiental/04-abril/PUBLICACION-DEL-15-DE-ABRIL-DE-2022.xlsx"],["Publicación 31 de marzo de 2022","2022/Transparencia/info-de-interes/siipviales/ambiental/03-marzo/PUBLICACION-DEL-31-DE-MARZO-DE-2022.xlsx"],["Publicación 15 de marzo de 2022","2022/Transparencia/info-de-interes/siipviales/ambiental/03-marzo/PUBLICACION-DEL-15-DE-MARZO-DE-2022.xlsx"],["Publicación 28 de febrero de 2022","2022/Transparencia/info-de-interes/siipviales/ambiental/03-marzo/PUBLICACION-DEL-28-DE-FEBRERO-DE-2022.xlsx"],["Publicación 15 de febrero de 2022","2022/Transparencia/info-de-interes/siipviales/ambiental/02-febrero/PUBLICACION-DEL-15-DE-FEBRERO-DE-2022.xlsx"],["Publicación 30 de enero de 2022","2022/Transparencia/info-de-interes/siipviales/ambiental/02-febrero/PUBLICACION-DEL-31-DE-ENERO-DE-2022.xlsx"],["Publicación 15 de enero de 2022","2022/Transparencia/info-de-interes/siipviales/ambiental/01-enero/directorio/PUBLICACION-DEL-15-DE-ENERO-DE-2022.xlsx"]],"2021":[["Publicación 31 de diciembre de 2021","2021/Transparencia/Info-de-interes/Siipviales/Ambiental/12-diciembre/PUBLICACION-DEL-31-DE-DICIEMBRE-DE-2021.xlsx"],["Publicación 15 de diciembre de 2021","2021/Transparencia/Info-de-interes/Siipviales/Ambiental/12-diciembre/PUBLICACION-DEL-15-DE-DICIEMBRE-DE-2021.xlsx"],["Publicación 30 de noviembre de 2021","2021/Transparencia/Info-de-interes/Siipviales/Ambiental/11-noviembre/PUBLICACION-DEL-30-DE-NOVIEMBRE-DE-2021.xlsx"],["Publicación 15 de noviembre de 2021","2021/Transparencia/Info-de-interes/Siipviales/Ambiental/11-noviembre/PUBLICACION-DEL-15-DE-NOVIEMBRE-DE-2021.xlsx"],["Publicación 31 de octubre de 2021","2021/Transparencia/Info-de-interes/Siipviales/Ambiental/10-octubre/PUBLICACION-DEL-31-DE-OCTUBRE-DE-2021.xlsx"],["Publicación 15 de octubre de 2021","2021/Transparencia/Info-de-interes/Siipviales/Ambiental/10-octubre/PUBLICACION-DEL-15-DE-OCTUBRE-DE-2021.xlsx"],["Publicación 30 de septiembre de 2021","2021/Transparencia/Info-de-interes/Siipviales/Ambiental/09-septiembre/PUBLICACION-DEL-30-DE-SEPTIEMBRE-DE-2021.xlsx"],["Publicación 15 de septiembre de 2021","2021/Transparencia/Info-de-interes/Siipviales/Ambiental/09-septiembre/PUBLICACION-DEL-15-DE-SEPTIEMBRE-DE-2021.xlsx"],["Publicación 30 de agosto de 2021","2021/Transparencia/Info-de-interes/Siipviales/Ambiental/08-agosto/PUBLICACION-DEL-31-DE-AGOSTO-DE-2021.xlsx"],["Publicación 15 de agosto de 2021","2021/Transparencia/Info-de-interes/Siipviales/Ambiental/08-agosto/PUBLICACION-DEL-15-DE-AGOSTO-DE-2021.xlsx"],["Publicación 31 de julio de 2021","2021/Transparencia/Info-de-interes/Siipviales/Ambiental/08-agosto/PUBLICACION-DEL-31-DE-JULIO-DE-2021.xlsx"],["Publicación 15 de julio de 2021","2021/Transparencia/Info-de-interes/Siipviales/Ambiental/07-julio/PUBLICACION-DEL-15-DE-JULIO-DE-2021.xlsx"],["Publicación 30 de junio de 2021","2021/Transparencia/Info-de-interes/Siipviales/Ambiental/06-Junio/PUBLICACION-DEL-30-DE-JUNIO-DE-2021.xlsx"],["Publicación 15 de junio de 2021","2021/Transparencia/Info-de-interes/Siipviales/Ambiental/06-Junio/PUBLICACION-DEL-15-DE-JUNIO-DE-2021.xlsx"],["Publicación 31 de mayo de 2021","2021/Transparencia/Info-de-interes/Siipviales/Ambiental/05-Mayo/PUBLICACION-DEL-15-DE-MAYO-DE-2021.xlsx"],["Publicación 15 de mayo de 2021","2021/Transparencia/Info-de-interes/Siipviales/Ambiental/05-Mayo/PUBLICACION-DEL-15-DE-MAYO-DE-2021.xlsx"],["Publicación 30 de abril de 2021","2021/Transparencia/Info-de-interes/Siipviales/Ambiental/05-Mayo/PUBLICACION_DEL_30_DE_ABRIL_DE_2021.xlsx"],["Publicación 15 de abril de 2021","2021/Transparencia/Info-de-interes/Siipviales/Ambiental/04-abril/PUBLICACION-DEL-15-DE-ABRIL-DE-2021.xlsx"],["Publicación 31 de marzo de 2021","2021/Transparencia/Info-de-interes/Siipviales/Ambiental/04-abril/PUBLICACION-DEL-31-MARZO-DE-2021.xlsx"],["Publicación 15 de marzo de 2021","2021/Transparencia/Info-de-interes/Siipviales/Ambiental/03-Marzo/23-03-21/PUBLICACION-DEL-15-MARZO-DE-2021.xlsx"],["Publicación 28 de febrero de 2021","2021/Transparencia/Info-de-interes/Siipviales/Ambiental/03-Marzo/18-03-21/PUBLICACION-DEL-28-FEBRERO-DE-2021.xlsx"],["Publicación 15 de febrero de 2021","2021/Transparencia/Info-de-interes/Siipviales/Ambiental/03-Marzo/18-03-21/PUBLICACION-DEL-15-FEBRERO-DE-2021.xlsx"],["Publicación 31 de enero de 2021","2021/Transparencia/Info-de-interes/Siipviales/Ambiental/02-Febrero/PUBLICACION-DEL-31-ENERO-DE-2021-2.xlsx"],["Publicación 15 de enero de 2021","2021/Transparencia/Info-de-interes/Siipviales/Ambiental/01-Enero/PUBLICACION-DEL-15-ENERO-DE-2021.xlsx"]],"2020":[["Publicación 31 de diciembre de 2020","2020/Transparencia/Informaci%C3%B3n_de_Interes/Siipviales/Ambiental/12_Diciembre/PUBLICACION-DEL-31-DICIEMBRE-DE-2020.xlsx"],["Publicación 15 de diciembre de 2020","2020/Transparencia/Informaci%C3%B3n_de_Interes/Siipviales/Ambiental/12_Diciembre/PUBLICACION%20DEL%2015%20DICIEMBRE%20DE%202020.xlsx"],["Publicación 30 de noviembre de 2020","2020/Transparencia/Informaci%C3%B3n_de_Interes/Siipviales/Ambiental/11-Noviembre/PUBLICACION-DEL-30-NOVIEMBRE-DE-2020.xlsx"],["Publicación 15 de noviembre de 2020","2020/Transparencia/Informaci%C3%B3n_de_Interes/Siipviales/Ambiental/11-Noviembre/PUBLICACION-DEL-15-NOVIEMBRE-DE-2020.xlsx"],["Publicación 31 de octubre de 2020","2020/Transparencia/Informaci%C3%B3n_de_Interes/Siipviales/Ambiental/10-Octubre/PUBLICACION-DEL-31-DE-OCTUBRE-DE-2020.xlsx"],["Publicación 15 de octubre de 2020","2020/Transparencia/Informaci%C3%B3n_de_Interes/Siipviales/Ambiental/10-octubre/PUBLICACION-DEL-15-DE-OCTUBRE-DE-2020.xlsx"],["Publicación 30 de septiembre de 2020","2020/Transparencia/Informaci%C3%B3n_de_Interes/Siipviales/Ambiental/09-Septiembre/PUBLICACION-DEL-30-DE-SEPTIEMBRE-DE-2020.xlsx"],["Publicación 15 de septiembre de 2020","2020/Transparencia/Informaci%C3%B3n_de_Interes/Siipviales/Ambiental/09-Septiembre/PUBLICACION-DEL-15-DE-SEPTIEMBRE-DE-2020.xlsx"],["Publicación 30 de agosto de 2020","2020/Transparencia/Informaci%C3%B3n_de_Interes/Siipviales/Ambiental/08_Agosto/PUBLICACION-DEL-31-DE-AGOSTO-DE-2020.xlsx"],["Publicación 15 de agosto de 2020","2020/Transparencia/Informaci%C3%B3n_de_Interes/Siipviales/Ambiental/08_Agosto/PUBLICACION_DEL_15_DE_AGOSTO_DE_2020.xlsx"],["Publicación 31 de julio de 2020","2020/Transparencia/Informaci%C3%B3n_de_Interes/Siipviales/Ambiental/07-Julio/PUBLICACION-DEL-31-DE-JULIO-DE-2020-V2.xlsx"],["Publicación 15 de julio de 2020","2020/Transparencia/Informaci%C3%B3n_de_Interes/Siipviales/Ambiental/07-Julio/PUBLICACION-DEL-15-DE-JULIO-DE-2020.xlsx"],["Publicación 30 de junio de 2020","2020/Transparencia/Informaci%C3%B3n_de_Interes/Siipviales/Ambiental/06_Junio/PUBLICACION_DEL_30_DE_JUNIO_DE_2020.xlsx"],["Publicación 15 de junio de 2020","2020/Transparencia/Informaci%C3%B3n_de_Interes/Siipviales/Ambiental/06_Junio/PUBLICACION_DEL_15_DE_JUNIO_DE_2020.xlsx"],["Publicación 31 de mayo de 2020","2020/Transparencia/Informaci%C3%B3n_de_Interes/Siipviales/Ambiental/05_Mayo/PUBLICACION_DEL_31_DE_MAYO_DE_2020.xlsx"],["Publicación 15 de mayo de 2020","2020/Transparencia/Informaci%C3%B3n_de_Interes/Siipviales/Ambiental/05_Mayo/PUBLICACION_DEL_15_DE_MAYO_DE_2020.xlsx"],["Publicación 30 de abril de 2020","2020/Transparencia/Informaci%C3%B3n_de_Interes/Siipviales/Ambiental/05_Mayo/PUBLICACION_DEL_30_DE_ABRIL_DE_2020.xlsx"],["Publicación 15 de abril de 2020","2020/Transparencia/Informaci%C3%B3n_de_Interes/Siipviales/Ambiental/04_Abril/PUBLICACION_DEL_15_DE_ABRIL_DE_2020.xlsx"],["Publicación 31 de marzo de 2020","2020/Transparencia/Informaci%C3%B3n_de_Interes/Siipviales/Ambiental/03_Marzo/PUBLICACION_DEL_15_DE_MARZO_DE_2020.xlsx"],["Publicación 15 de marzo de 2020","2020/Transparencia/Informaci%C3%B3n_de_Interes/Siipviales/Ambiental/03_Marzo/PUBLICACION_DEL_15_DE_MARZO_DE_2020.xlsx"],["Publicación 29 de febrero de 2020","2020/Transparencia/Informaci%C3%B3n_de_Interes/Siipviales/Ambiental/03_Marzo/_PUBLICACION_DEL_29_DE_FEBRERO_2020_.xlsx"],["Publicación 15 de febrero de 2020","2020/Transparencia/Informaci%C3%B3n_de_Interes/Siipviales/Ambiental/02_Febrero/PUBLICACION_DEL_15_DE_FEBRERO_2020.xlsx"],["Publicación 31 de enero de 2020","2020/Transparencia/Informaci%C3%B3n_de_Interes/Siipviales/Ambiental/01_Enero/PUBLICACION_DEL_31_DE_ENERO_2020.xlsx"],["Publicación 15 de enero de 2020","2020/Transparencia/Informaci%C3%B3n_de_Interes/Siipviales/Ambiental/01_Enero/PUBLICACION_DEL_15_DE_ENERO_2020.xlsx"]],"2019":[["Publicación 31 de diciembre de 2019","2019/Transparencia/lnformacion%20de%20interes/Siipviales/ambiental/12_Diciembre/PUBLICACION_DEL_31_DE_DICIEMBRE_DE_2019.xlsx"],["Publicación 15 de diciembre de 2019","2019/Transparencia/lnformacion%20de%20interes/Siipviales/ambiental/12_Diciembre/PUBLICACION_DEL_15_DE_DICIEMBRE_DE_2019.xlsx"],["Publicación 30 de noviembre de 2019","2019/Transparencia/lnformacion%20de%20interes/Siipviales/ambiental/11_Noviembre/PUBLICACION_DEL_30_DE_NOVIEMBRE_DE_2019.xlsx"],["Publicación 15 de noviembre de 2019","2019/Transparencia/lnformacion%20de%20interes/Siipviales/ambiental/11_Noviembre/PUBLICACION_DEL_15_DE_NOVIEMBRE_DE_2019.xlsx"],["Publicación 31 de octubre de 2019","2019/Transparencia/lnformacion%20de%20interes/Siipviales/ambiental/10_Octubre/PUBLICACION_DEL_31_DE_OCTUBRE_DE_2019.xlsx"],["Publicación 15 de octubre de 2019","2019/Transparencia/lnformacion%20de%20interes/Siipviales/ambiental/10_Octubre/PUBLICACION_DEL_15%20DE_OCTUBRE_DE_2019.xlsx"],["Publicación 30 de septiembre de 2019","2019/Transparencia/lnformacion%20de%20interes/Siipviales/ambiental/09_Septiembre/PUBLICACION_DEL_30_DE_SEPTIEMBRE_DE_2019.xlsx"],["Publicación 15 de septiembre de 2019","2019/Transparencia/lnformacion%20de%20interes/Siipviales/ambiental/09_Septiembre/PUBLICACION_DEL_15_DE_SEPTIEMBRE_DE_2019.xlsx"],["Publicación 31 de agosto de 2019","2019/Transparencia/lnformacion%20de%20interes/Siipviales/ambiental/08_Agosto/PUBLICACION_DEL_31_DE_AGOSTO_DE_2019.xlsx"],["Publicación 15 de agosto de 2019","2019/Transparencia/lnformacion%20de%20interes/Siipviales/ambiental/08_Agosto/PUBLICACION_DEL_15_DE_AGOSTO_DE_2019.xlsx"],["Publicación 31 de julio de 2019","2019/Transparencia/lnformacion%20de%20interes/Siipviales/ambiental/07_Julio/PUBLICACION_DEL_31_DE_JULIO_DE_2019.xlsx"],["Publicación 15 de julio de 2019","2019/Transparencia/lnformacion%20de%20interes/Siipviales/ambiental/07_Julio/PUBLICACION_DEL_15_DE_JULIO_DE_2019_.xlsx"],["Publicación 30 de junio de 2019","2019/Transparencia/lnformacion%20de%20interes/Siipviales/ambiental/06_Junio/PUBLICACION_DEL_30_DE_JUNIO_DE_2019.xlsx"],["Publicación 15 de junio de 2019","2019/Transparencia/lnformacion%20de%20interes/Siipviales/ambiental/06_Junio/PUBLICACION_DEL_15_DE_JUNIO_DE_2019.xlsx"],["Publicación 30 de mayo de 2019","2019/Transparencia/lnformacion%20de%20interes/Siipviales/ambiental/06_Junio/PUBLICACION_DEL_31_DE_MAYO_DE_2019.xlsx"],["Publicación 15 de mayo de 2019","2019/Transparencia/lnformacion%20de%20interes/Siipviales/ambiental/05%20Mayo/PUBLICACION_DEL_15_DE_MAYO_DE_2019.xlsx"],["Publicación 30 de abril de 2019","2019/Transparencia/lnformacion%20de%20interes/Siipviales/ambiental/04%20Abril/PUBLICACION_DEL_30_DE_ABRIL_DE_2019.xlsx"],["Publicación 15 de abril de 2019","2019/Transparencia/lnformacion%20de%20interes/Siipviales/ambiental/04%20Abril/PUBLICACION_DEL_15_DE_ABRIL_DE_2019.xlsx"],["Publicación 30 de marzo de 2019","2019/Transparencia/lnformacion%20de%20interes/Siipviales/ambiental/03%20Marzo/PUBLICACION_DEL_31_DE_MARZO_DE_2019_original.xlsx"],["Publicación 15 de marzo de 2019","2019/Transparencia/lnformacion%20de%20interes/Siipviales/ambiental/03%20Marzo/PUBLICACION_15_DE_MARZO_DE_2019.xlsx"],["Publicación 28 de febrero de 2019","2019/Transparencia/lnformacion%20de%20interes/Siipviales/ambiental/02%20Febrero/PUBLICACION_28_DE_FEBRERO_DE_2019.xlsx"],["Publicación 15 de febrero de 2019","2019/Transparencia/lnformacion%20de%20interes/Siipviales/ambiental/02%20Febrero/PUBLICACION_15_DE_FEBRERO_DE_2019.xlsx"],["Publicación 31 de enero de 2019","2019/Transparencia/lnformacion%20de%20interes/Siipviales/ambiental/02%20Febrero/PUBLICACION%2031%20DE%20ENERO%20DE%202019.xlsx"],["Publicación 15 de enero de 2019","2019/Transparencia/lnformacion%20de%20interes/Siipviales/ambiental/01%20enero/PUBLICACION%2015%20DE%20ENERO%20DE%202019.xlsx"]],"2018":[["Publicación 31 de diciembre de 2018","2018/Transparencia/Informacion%20de%20interes/siipviales/12_Diciembre/PUBLICACION_31_DE_DICIEMBRE_DE_2018.xlsx"],["Publicación 15 de diciembre de 2018","2018/Transparencia/Informacion%20de%20interes/siipviales/12_Diciembre/PUBLICACION_15_DE_DICIEMBRE_DE_2018.xlsx"],["Publicación 30 de noviembre de 2018","2018/Transparencia/Informacion%20de%20interes/siipviales/11_Noviembre/PUBLICACION%2030%20DE%20NOVIEMBRE%20DE%202018.xlsx"],["Publicación 15 de noviembre de 2018","2018/Transparencia/Informacion%20de%20interes/siipviales/11_Noviembre/PUBLICACION_15_DE_NOVIEMBRE_DE_2018.xlsx"],["Publicación 31 de octubre de 2018","2018/Transparencia/Informacion%20de%20interes/siipviales/10_Octubre/PUBLICACION_31_DE_OCTUBRE_DE_2018.xlsx"],["Publicación 15 de octubre de 2018","2018/Transparencia/Informacion%20de%20interes/siipviales/10_Octubre/PUBLICACION_15_DE_OCTUBRE_DE_2018.xlsx"],["Publicación 30 de septiembre de 2018","2018/Transparencia/Informacion%20de%20interes/siipviales/09_septiembre/PUBLICACION%2030%20DE%20SEPTIEMBRE%20DE%202018.xlsx"],["Publicación 15 de septiembre de 2018","2018/Transparencia/Informacion%20de%20interes/siipviales/09_septiembre/PUBLICACION_15_DE_SEPTIEMBRE_DE_2018.xlsx"],["Publicación 31 de agosto de 2018","2018/Transparencia/Informacion%20de%20interes/siipviales/08_Agosto/PUBLICACION_31_DE_AGOSTO_DE_2018.xlsx"],["Publicación 15 de agosto de 2018","2018/Transparencia/Informacion%20de%20interes/siipviales/08_Agosto/PUBLICACION_15_DE_AGOSTO_DE_2018_02.xlsx"],["Publicación 31 de julio de 2018","2018/Transparencia/Informacion%20de%20interes/siipviales/07_Julio/Ambiental/PUBLICACION%2031%20DE%20JULIO%20DE%202018.xlsx"],["Publicación 15 de julio de 2018","2018/Transparencia/Informacion%20de%20interes/siipviales/07_Julio/PUBLICACION_15_DE_JULIO_DE_2018.xlsx"],["Publicación 30 de junio de 2018","2018/Transparencia/Informacion%20de%20interes/siipviales/07_Julio/PUBLICACION%2030%20DE%20JUNIO%20DE%202018%20actualizada%20%2010-07-2018.xlsx"],["Publicación 15 de junio de 2018","2018/Transparencia/Informacion%20de%20interes/siipviales/06_Junio/PUBLICACION%2015%20DE%20JUNIO%20DE%202018%20-%2027-06-2018.xlsx"],["Publicación 31 de mayo de 2018","2018/Transparencia/Informacion%20de%20interes/siipviales/05_Mayo/PUBLICACION_31_DE_MAYO_DE_2018.xlsx"],["Publicación 15 de mayo de 2018","2018/Transparencia/Informacion%20de%20interes/siipviales/05_Mayo/PUBLICACION_15_DE_MAYO_DE_2018.xlsx"],["Publicación 30 de abril de 2018","2018/Transparencia/Informacion%20de%20interes/siipviales/04_Abril/PUBLICACION_30_DE_ABRIL_DE_2018.xlsx"],["Publicación 15 de abril de 2018","2018/Transparencia/Informacion%20de%20interes/siipviales/04_Abril/PUBLICACION_15_DE_ABRIL_DE_2018.xlsx"],["Publicación 28 de marzo de 2018","2018/Transparencia/Informacion%20de%20interes/siipviales/03_Marzo/Ambiental/PUBLICACION_28_DE_MARZO_DE_2018.xlsx"],["Publicación 15 de marzo de 2018","2018/Transparencia/Informacion%20de%20interes/siipviales/03_Marzo/Ambiental/PUBLICACION_15_DE_MARZO_DE_2018.xlsx"],["Publicación 28 de febrero de 2018","2018/Transparencia/Informacion%20de%20interes/siipviales/02%20Febrero/Ambiental/portafolio/PUBLICACION_28_DE_FEBRERO_DE_2018.xlsx"],["Publicación 15 de febrero de 2018","2018/Transparencia/Informacion%20de%20interes/siipviales/02%20Febrero/Ambiental/portafolio/PUBLICACION%2015%20DE%20FEBRERO%20DE%202018.xlsx"],["Publicación 31 de enero de 2018","2018/Transparencia/Informacion%20de%20interes/siipviales/01%20Enero/Ambiental/Portafolio/PUBLICACION%2031%20DE%20ENERO%20DE%202018.xlsx"],["Publicación 15 de enero de 2018","2018/Transparencia/Informacion%20de%20interes/siipviales/01%20Enero/Ambiental/Portafolio/PUBLICACION%2015%20DE%20ENERO%20DE%202018.xlsx"]],"2017":[["Publicación 31 de diciembre de 2017","2018/Transparencia/Informacion%20de%20interes/siipviales/01%20Enero/Ambiental/Portafolio/PUBLICACION%2015%20DE%20ENERO%20DE%202018.xlsx"],["Publicación 15 de diciembre de 2017","2017/PORTAL%20WEB%20IDU/SIIPVIALES/AMBIENTAL/PORTAFOLIO/0007.%20Directorio%20de%20Proveedores%20(18.12.17).xlsx"],["Publicación 30 de noviembre de 2017","2017/PORTAL%20WEB%20IDU/SIIPVIALES/AMBIENTAL/PORTAFOLIO/0006.%20Directorio%20de%20Proveedores%20(30.11.17).xlsx"],["Publicación 15 de noviembre de 2017","2017/PORTAL%20WEB%20IDU/SIIPVIALES/AMBIENTAL/PORTAFOLIO/0005.%20Directorio%20de%20Proveedores%20(15.11.17).xlsx"],["Publicación 31 de octubre de 2017","2017/PORTAL%20WEB%20IDU/SIIPVIALES/AMBIENTAL/PORTAFOLIO/0003.%20Directorio%20de%20Proveedores%20(31.10.17).xlsx"],["Publicación 15 de octubre de 2017","2017/PORTAL%20WEB%20IDU/SIIPVIALES/AMBIENTAL/PORTAFOLIO/0001.%20Directorio%20de%20Proveedores%20(15.10.17).xlsx"],["Publicación 30 de septiembre de 2017","2017/PORTAL%20WEB%20IDU/SIIPVIALES/AMBIENTAL/PORTAFOLIO/0002.%20Directorio%20de%20Proveedores%20(30.09.17).xlsx"],["Publicación 15 de septiembre de 2017","https://www.idu.gov.co/web/content/8807?unique=622aa171afae19320486da9ea39a665095bbb0df&download=true"],["Publicación 31 de agosto de 2017","Transparencia/Informacion%20de%20interes/SIIPVIALES/Ambiental/Portafolio/2017/09%20Septiembre/01%20PUBLICACION%2031%20AGOSTO%20DE%202017.xlsx"],["Publicación 15 de agosto de 2017","Transparencia/Informacion%20de%20interes/SIIPVIALES/Ambiental/Portafolio/2017/09%20Septiembre/02%20PUBLICACION%2015%20AGOSTO%20DE%202017%20%28Inactivacion%20459%20y%20460%29.xlsx"],["Publicación 31 de julio de 2017","Transparencia/Informacion%20de%20interes/SIIPVIALES/Ambiental/Portafolio/2017/09%20Septiembre/03%20PUBLICACION%2015%20AGOSTO%20DE%202017.xlsx"],["Publicación 15 de julio de 2017","Transparencia/Informacion%20de%20interes/SIIPVIALES/Ambiental/Portafolio/2017/09%20Septiembre/04%20PUBLICACION%2015%20JULIO%20DE%202017.xlsx"],["Publicación 30 de junio de 2017","Transparencia/Informacion%20de%20interes/SIIPVIALES/Ambiental/Portafolio/2017/09%20Septiembre/05%20PUBLICACION%2030%20JUNIO%20DE%202017.xlsx"],["Publicación 15 de junio de 2017","Transparencia/Informacion%20de%20interes/SIIPVIALES/Ambiental/Portafolio/2017/09%20Septiembre/06%20PUBLICACION%2015%20JUNIO%20DE%202017.xlsx"],["Publicación 31 de mayo de 2017","Transparencia/Informacion%20de%20interes/SIIPVIALES/Ambiental/Portafolio/2017/09%20Septiembre/07%20PUBLICACION%20%2031%20MAYO%20DE%202017.xlsx"],["Publicación 15 de mayo de 2017","Transparencia/Informacion%20de%20interes/SIIPVIALES/Ambiental/Portafolio/2017/09%20Septiembre/08%20PUBLICACION%2015%20MAYO%20DE%202017.xlsx"],["Publicación 30 de abril de 2017","Transparencia/Informacion%20de%20interes/SIIPVIALES/Ambiental/Portafolio/2017/09%20Septiembre/09%20PUBLICACION%2030%20ABRIL%20DE%202017.xlsx"],["Publicación 15 de abril de 2017","Transparencia/Informacion%20de%20interes/SIIPVIALES/Ambiental/Portafolio/2017/09%20Septiembre/12%20PUBLICACION%2015%20MARZO%20DE%202017.xlsx"],["Publicación 31 de marzo de 2017","Transparencia/Informacion%20de%20interes/SIIPVIALES/Ambiental/Portafolio/2017/09%20Septiembre/11%20PUBLICACION%2031%20MARZO%20DE%202017.xlsx"],["Publicación 15 de marzo de 2017","Transparencia/Informacion%20de%20interes/SIIPVIALES/Ambiental/Portafolio/2017/09%20Septiembre/12%20PUBLICACION%2015%20MARZO%20DE%202017.xlsx"],["Publicación 28 de febrero de 2017","Transparencia/Informacion%20de%20interes/SIIPVIALES/Ambiental/Portafolio/2017/09%20Septiembre/13%20PUBLICACION%2028%20FEBRERO%20DE%202017.xlsx"],["Publicación 15 de febrero de 2017","Transparencia/Informacion%20de%20interes/SIIPVIALES/Ambiental/Portafolio/2017/09%20Septiembre/14%20PUBLICACION%2015%20FEBRERO%20DE%202017.xlsx"],["Publicación 31 de enero de 2017","Transparencia/Informacion%20de%20interes/SIIPVIALES/Ambiental/Portafolio/2017/09%20Septiembre/15%20PUBLICACION%2031%20ENERO%20DE%202017.xlsx"],["Publicación 15 de enero de 2017","Transparencia/Informacion%20de%20interes/SIIPVIALES/Ambiental/Portafolio/2017/09%20Septiembre/16%20PUBLICACION%2015%20ENERO%20DE%202017.xlsx"]],"2016":[["Publicación 31 de diciembre de 2016","Transparencia/Informacion%20de%20interes/SIIPVIALES/Ambiental/Portafolio/2016/01%20PUBLICACION%2031%20DICIEMBRE%20DE%202016..xlsx"],["Publicación 15 de diciembre de 2016","Transparencia/Informacion%20de%20interes/SIIPVIALES/Ambiental/Portafolio/2016/02%20PUBLICACION%2015%20DICIEMBRE%20DE%202016.xlsx"],["Publicación 30 de noviembre de 2016","Transparencia/Informacion%20de%20interes/SIIPVIALES/Ambiental/Portafolio/2016/03%20PUBLICACION%2030%20NOVIEMBRE%20DE%202016.xlsx"],["Publicación 15 de noviembre de 2016","Transparencia/Informacion%20de%20interes/SIIPVIALES/Ambiental/Portafolio/2016/04%20PUBLICACION%2015%20DE%20NOVIEMBRE%20DE%202016.xlsx"],["Publicación 31 de octubre de 2016","Transparencia/Informacion%20de%20interes/SIIPVIALES/Ambiental/Portafolio/2016/05%20PUBLICACION%2031%20DE%20OCTUBRE%20DE%202016%20VF.xlsx"],["Publicación 15 de octubre de 2016","Transparencia/Informacion%20de%20interes/SIIPVIALES/Ambiental/Portafolio/2016/06%20PUBLICACION%2015%20DE%20OCTUBRE%20DE%202016%20VF.xlsx"],["Publicación 30 de septiembre de 2016","Transparencia/Informacion%20de%20interes/SIIPVIALES/Ambiental/Portafolio/2016/07%20PUBLICACION%2030%20DE%20SEPTIEMBRE%20DE%202016.xlsx"],["Publicación 15 de septiembre de 2016","Transparencia/Informacion%20de%20interes/SIIPVIALES/Ambiental/Portafolio/2016/08%20PUBLICACION%2015%20DE%20SEPTIEMBRE%20DE%202016.xlsx"],["Publicación 31 de agosto de 2016","Transparencia/Informacion%20de%20interes/SIIPVIALES/Ambiental/Portafolio/2016/09%20PUBLICACION%2031%20DE%20AGOSTO%20DE%202016.xlsx"],["Publicación 15 de agosto de 2016","Transparencia/Informacion%20de%20interes/SIIPVIALES/Ambiental/Portafolio/2016/10%20PUBLICACION%2015%20DE%20AGOSTO%20DE%202016.xlsx"],["Publicación 31 de julio de 2016","Transparencia/Informacion%20de%20interes/SIIPVIALES/Ambiental/Portafolio/2016/11%20PUBLICACION%2031%20DE%20JULIO%20DE%202016.xlsx"],["Publicación 15 de julio de 2016","Transparencia/Informacion%20de%20interes/SIIPVIALES/Ambiental/Portafolio/2016/12%20PUBLICACION%2015%20DE%20JULIO%20DE%202016.xlsx"],["Publicación 30 de junio de 2016","Transparencia/Informacion%20de%20interes/SIIPVIALES/Ambiental/Portafolio/2016/13%20PUBLICACION%2030%20DE%20JUNIODE%202016%20VF.xlsx"],["Publicación 15 de junio de 2016","Transparencia/Informacion%20de%20interes/SIIPVIALES/Ambiental/Portafolio/2016/14%20PUBLICACION%2015%20DE%20JUNIODE%202016.xlsx"],["Publicación 31 de mayo de 2016","Transparencia/Informacion%20de%20interes/SIIPVIALES/Ambiental/Portafolio/2016/15%20PUBLICACION%2031%20DE%20MAYO%20DE%202016.xlsx"],["Publicación 15 de mayo de 2016","Transparencia/Informacion%20de%20interes/SIIPVIALES/Ambiental/Portafolio/2016/16%20PUBLICACION%2015%20DE%20MAYO%20DE%202016.xlsx"],["Publicación 30 de abril de 2016","Transparencia/Informacion%20de%20interes/SIIPVIALES/Ambiental/Portafolio/2016/17%20PUBLICACION%2030%20DE%20ABRIL%20DE%202016%20FINAL.xlsx"],["Publicación 15 de abril de 2016","Transparencia/Informacion%20de%20interes/SIIPVIALES/Ambiental/Portafolio/2016/18%20PUBLICACION%2015DE%20ABRIL%20DE%202016.xlsx"],["Publicación 31 de marzo de 2016","Transparencia/Informacion%20de%20interes/SIIPVIALES/Ambiental/Portafolio/2016/19%20PUBLICACION%2031%20DE%20MARZO%20DE%202016.xlsx"],["Publicación 15 de marzo de 2016","Transparencia/Informacion%20de%20interes/SIIPVIALES/Ambiental/Portafolio/2016/20%20PUBLICACION%2015%20DE%20MARZO%20DE%202016.xlsx"],["Publicación 29 de febrero de 2016","Transparencia/Informacion%20de%20interes/SIIPVIALES/Ambiental/Portafolio/2016/21%20PUBLICACION%2029%20DE%20FEBRERO%20DE%202016.xlsx"],["Publicación 15 de febrero de 2016","Transparencia/Informacion%20de%20interes/SIIPVIALES/Ambiental/Portafolio/2016/22%20PUBLICACION%2015%20DE%20FEBRERO%20DE%202016.xlsx"],["Publicación 31 de enero de 2016","Transparencia/Informacion%20de%20interes/SIIPVIALES/Ambiental/Portafolio/2016/23%20PUBLICACION%2031%20DE%20ENERO%20DE%202016.xlsx"],["Publicación 15 de enero de 2016","Transparencia/Informacion%20de%20interes/SIIPVIALES/Ambiental/Portafolio/2016/24%20PUBLICACION%2015%20DE%20ENERO%20DE%202016.xlsx"]]}};
+
+  // Dirección de un archivo: ruta relativa a IDU_FILES, o la dirección completa si ya la trae
+  function histUrl(p) { return /^https?:\/\//i.test(p) ? p : IDU_FILES + p; }
+
+  // Tipo de archivo (XLSX, PDF…): sale del nombre; si el nombre no tiene extensión, no se muestra
+  function histExt(p) {
+    var f = p.split('?')[0].split('/').pop();
+    return f.indexOf('.') > -1 ? f.split('.').pop().toUpperCase() : '';
+  }
+
+  // Fila de archivo: nombre · tipo · icono de descarga
+  function histFileRow(it) {
+    var a = document.createElement('a');
+    a.className = 'et-doc-row ed-link';
+    a.href = histUrl(it[1]);
+    a.target = '_blank';
+    a.rel = 'noopener';
+    var n = document.createElement('span');
+    n.className = 'ed-name';
+    n.textContent = it[0];
+    a.appendChild(n);
+    var x = histExt(it[1]);
+    if (x) {
+      var e = document.createElement('span');
+      e.className = 'ed-ext';
+      e.textContent = x;
+      a.appendChild(e);
     }
-  };
+    a.insertAdjacentHTML('beforeend', DL_ICON);
+    return a;
+  }
+
+  // Años y archivos en una sola vista: selector de año + lista del año elegido (por defecto, el más reciente).
+  // Lo usan todos los históricos con años: Precios de Referencia, Fuentes, Franjas Funcionales POT y Directorio.
+  function renderYearsTabs(listEl, data, years) {
+    listEl.innerHTML = '';
+    var tabs = document.createElement('div');
+    tabs.className = 'yr-tabs';
+    tabs.setAttribute('role', 'tablist');
+    // reparto equilibrado de los años por fila: 14 = 7 + 7 · 11 = 6 + 5 · hasta 9 en una sola fila (en celular: 14 = 5 + 5 + 4 · 11 = 4 + 4 + 3)
+    tabs.style.setProperty('--per', Math.ceil(years.length / Math.ceil(years.length / 9)));
+    tabs.style.setProperty('--perm', Math.ceil(years.length / Math.ceil(years.length / 5)));
+    var panel = document.createElement('div');
+    panel.className = 'yr-panel';
+    panel.setAttribute('role', 'tabpanel');
+    var btns = [];
+    function show(y, focus) {
+      var items = data[y];
+      btns.forEach(function(b) {
+        var on = b.getAttribute('data-year') === y;
+        b.classList.toggle('is-on', on);
+        b.setAttribute('aria-selected', on ? 'true' : 'false');
+        b.tabIndex = on ? 0 : -1;
+        if (on && focus) b.focus();
+      });
+      panel.innerHTML = '';
+      var head = document.createElement('div');
+      head.className = 'yp-head';
+      head.innerHTML = '<b>' + y + '</b><span>' + histCount(items.length) + '</span>';
+      var list = document.createElement('div');
+      list.className = 'yp-list';
+      items.forEach(function(it) { list.appendChild(histFileRow(it)); });
+      panel.appendChild(head);
+      panel.appendChild(list);
+    }
+    years.forEach(function(y, i) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'yr-tab';
+      b.setAttribute('role', 'tab');
+      b.setAttribute('data-year', y);
+      b.textContent = y;
+      b.addEventListener('click', function() { show(y); });
+      b.addEventListener('keydown', function(e) {
+        var j = null;
+        if (e.key === 'ArrowRight') j = i + 1;
+        else if (e.key === 'ArrowLeft') j = i - 1;
+        else if (e.key === 'Home') j = 0;
+        else if (e.key === 'End') j = years.length - 1;
+        if (j === null) return;
+        e.preventDefault();
+        show(years[(j + years.length) % years.length], true);
+      });
+      tabs.appendChild(b);
+      btns.push(b);
+    });
+    listEl.appendChild(tabs);
+    listEl.appendChild(panel);
+    show(years[0]);
+  }
 
   window.showPreciosHistYears = function(key) {
     var cat = PRECIOS_HIST[key];
@@ -1354,33 +1595,42 @@
     document.getElementById('precios-historico-level').style.display = 'none';
     document.getElementById('precios-hist-years-level').style.display = 'flex';
     document.getElementById('precios-hist-years-title').textContent = cat.label;
-    var html = '';
-    for (var i = 0; i < cat.years.length; i++) {
-      var y = cat.years[i];
-      html += '<div class="chapter-row" data-cat="' + key + '" data-year="' + y + '">'
-            + '<div class="cr-left"><span class="cr-name">' + y + '</span></div>'
-            + '<div class="cr-left" style="gap:8px;"><svg class="cr-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></div>'
-            + '</div>';
-    }
     var listEl2 = document.getElementById('precios-hist-years-list');
-    listEl2.innerHTML = html;
-    var rows = listEl2.querySelectorAll('.chapter-row');
-    for (var r = 0; r < rows.length; r++) {
-      rows[r].addEventListener('click', function(){
-        showPreciosHistFiles(this.getAttribute('data-cat'), this.getAttribute('data-year'));
-      });
+    var sw = document.getElementById('precios-hist-switch');
+    var soon = document.getElementById('precios-hist-pot555');
+    listEl2.style.display = '';
+    soon.style.display = 'none';
+    renderYearsTabs(listEl2, cat.data, histYearsOf(cat));
+    if (key === 'pot' && SHOW_POT555) {
+      sw.style.display = 'flex';
+      sw.innerHTML = '<button type="button" class="hs-btn is-on" data-pot="190">POT 190</button>'
+                   + '<button type="button" class="hs-btn" data-pot="555">POT 555<span class="hs-soon">Próximamente</span></button>';
+      var hsb = sw.querySelectorAll('.hs-btn');
+      for (var i = 0; i < hsb.length; i++) {
+        hsb[i].addEventListener('click', function() {
+          var v = this.getAttribute('data-pot');
+          for (var j = 0; j < hsb.length; j++) hsb[j].classList.toggle('is-on', hsb[j] === this);
+          listEl2.style.display = (v === '190') ? '' : 'none';
+          soon.style.display = (v === '555') ? 'block' : 'none';
+        });
+      }
+    } else {
+      sw.style.display = 'none';
+      sw.innerHTML = '';
     }
   };
 
-  window.showPreciosHistFiles = function(key, year) {
-    var cat = PRECIOS_HIST[key];
-    if (!cat) return;
-    document.getElementById('precios-hist-years-level').style.display = 'none';
-    document.getElementById('precios-hist-files-level').style.display = 'flex';
-    document.getElementById('precios-hist-files-title').textContent = cat.label + ' — ' + year;
-    document.getElementById('precios-hist-files-list').innerHTML =
-      '<div class="et-doc-row"><span class="ed-name">Publicación ' + cat.label + ' ' + year + '-I</span></div>'
-      + '<div class="et-doc-row"><span class="ed-name">Publicación ' + cat.label + ' ' + year + '-II</span></div>';
+  // Directorio: cada nivel REEMPLAZA al anterior en el mismo lugar ('main' = vista inicial con los círculos)
+  window.dirGo = function(level) {
+    var panel = document.getElementById('panel-directorio');
+    var ids = { formatos: 'directorio-formatos-level', hist: 'directorio-hist-level' };
+    for (var k in ids) document.getElementById(ids[k]).style.display = 'none';
+    if (!ids[level]) { panel.style.display = 'flex'; return; }
+    panel.style.display = 'none';
+    document.getElementById(ids[level]).style.display = 'flex';
+    if (level === 'hist') {
+      renderYearsTabs(document.getElementById('directorio-hist-years-list'), DIRECTORIO_HIST.data, histYearsOf(DIRECTORIO_HIST));
+    }
   };
 
   var V3_CHAPTERS = {"1": {"name": "Aspectos Generales", "docs": [{"code": "100-11", "name": "Alcance y ámbito de aplicación"}, {"code": "101-13", "name": "Términos y definiciones"}, {"code": "102-11", "name": "Documentos de referencia y consulta"}, {"code": "103-11", "name": "Seguridad y salud"}, {"code": "104-11", "name": "Aspectos ambientales"}, {"code": "105-11", "name": "Responsabilidades especiales del constructor"}, {"code": "106-11", "name": "Supervisión"}, {"code": "107-11", "name": "Desarrollo de los trabajos"}, {"code": "108-11", "name": "Valoración de la obra ejecutada"}, {"code": "109-11", "name": "Selección, aprobación y control de laboratorios de ensayos"}]}, "2": {"name": "Materiales Básicos", "docs": [{"code": "200-11", "name": "Cemento asfáltico"}, {"code": "202-11", "name": "Cemento asfáltico modificado con polímeros"}, {"code": "210-11", "name": "Emulsión asfáltica"}, {"code": "212-11", "name": "Emulsión asfáltica modificada con polímeros"}, {"code": "220-11", "name": "Asfalto líquido para riegos de imprimación"}, {"code": "230-11", "name": "Estabilización con cal"}]}, "3": {"name": "Excavaciones y rellenos", "docs": [{"code": "310-11", "name": "Excavaciones para conformación de la subrasante"}, {"code": "320-11", "name": "Rellenos para conformación de la subrasante"}, {"code": "321-11", "name": "Mejoramiento de la subrasante con rajón"}, {"code": "330-11", "name": "Separación de suelos de subrasante y capas granulares con geotextil"}, {"code": "340-11", "name": "Subdrenes con geotextil y material granular"}, {"code": "342-11", "name": "Geomallas en capas asfálticas"}, {"code": "350-11", "name": "Excavaciones varias"}, {"code": "360-11", "name": "Cruce de redes de servicios públicos en calzadas mediante cárcamos"}]}, "4": {"name": "Subbases y bases", "docs": [{"code": "400-11", "name": "Capas granulares de base y subbase"}, {"code": "420-11", "name": "Capas de material granular estabilizado con cemento"}, {"code": "422-11", "name": "Capas de Material Granular Estabilizado en caliente con cemento asfáltico"}, {"code": "440-11", "name": "Capas de material granular estabilizado con emulsión asfáltica"}, {"code": "450-11", "name": "Reciclaje de Pavimento Asfáltico en el Sitio con Emulsión Asfáltica"}, {"code": "451-11", "name": "Reciclaje de Pavimento Asfáltico en el Sitio con Asfalto espumado"}, {"code": "452-11", "name": "Empleo de agregados pétreos a partir de concreto hidráulico reciclado"}, {"code": "454-11", "name": "Reciclaje de pavimento asfáltico en el sitio con cemento portland"}]}, "5": {"name": "Revestimientos asfálticos", "docs": [{"code": "500-13", "name": "Riego Imprimación"}, {"code": "502-11", "name": "Riego de liga"}, {"code": "503-13", "name": "Sellos de fisuras"}, {"code": "504-13", "name": "Riego de curado"}, {"code": "506-13", "name": "Sello arena-asfalto"}, {"code": "510-11", "name": "Mezclas asfálticas en caliente densas, semidensas y gruesas"}, {"code": "512-11", "name": "Mezcla asfáltica Drenante en caliente"}, {"code": "514-11", "name": "Mezcla asfáltica abierta en caliente"}, {"code": "520-11", "name": "Mezcla Asfáltica Discontinua en Caliente para Capa de Rodadura (Microaglomerado en Caliente)"}, {"code": "530-11", "name": "Lechadas asfálticas"}, {"code": "531-11", "name": "Tratamientos superficiales simple y doble"}, {"code": "540-11", "name": "Fresado de pavimentos asfálticos"}, {"code": "550-11", "name": "Mezcla asfáltica densa en frío"}, {"code": "552-11", "name": "Mezcla asfáltica abierta en frío"}, {"code": "560-11", "name": "Mezclas asfálticas en caliente con asfaltos modificados con caucho por vía húmeda"}, {"code": "570-11", "name": "Parcheos y bacheos"}, {"code": "571-13", "name": "Parcheo Mecanizado"}, {"code": "580-11", "name": "Parcheo de pavimento asfáltico con mezclas asfálticas prefabricadas almacenadas"}]}, "6": {"name": "Concreto", "docs": [{"code": "600-11", "name": "Pavimento de losas de concreto hidráulico"}]}, "7": {"name": "Espacio Público", "docs": [{"code": "700-11", "name": "Instalación de Adoquines de Arcilla para superficies de Tránsito Peatonal y vehicular"}, {"code": "701-11", "name": "Instalación de Adoquines de concreto para superficies de Tráfico Peatonal y vehicular"}, {"code": "710-11", "name": "Reductores de Velocidad - Tipo Popmeyanos"}, {"code": "720-13", "name": "Protección de Superficies con Recubrimiento Anti_Grafiti"}]}};
@@ -1444,7 +1694,7 @@
   function resetNested(){
     ['etg-circles','v-hist-circles','precios-circles'].forEach(function(id){ var e = document.getElementById(id); if (e) e.style.display = 'flex'; });
     ['etg-reveal','etic01-level','chapter-docs-level','versiones-hist-level','v3-chapters-level','v3-chapter-docs-level',
-     'precios-historico-level','precios-hist-years-level','precios-hist-files-level'].forEach(function(id){
+     'precios-historico-level','precios-hist-years-level','directorio-formatos-level','directorio-hist-level'].forEach(function(id){
       var e = document.getElementById(id); if (e) e.style.display = 'none';
     });
   }
