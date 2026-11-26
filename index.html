@@ -1172,20 +1172,33 @@
         <a class="quicknav-item" href="javascript:void(0)" onclick="document.getElementById('etg-circles').style.display='none'; document.getElementById('etg-reveal').style.display='flex';" style="--accent:var(--za);--accent-l:var(--za-l);--accent-d:var(--za-d);--pill:var(--zpill)">
           <div class="quicknav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2.5h9l4 4V21a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V3.5a1 1 0 0 1 1-1Z"/><path d="M14.5 2.5V7h4.5M8 12.5h8M8 16h8M8 9h4"/></svg></div>
           <b>Especificaciones<br>Técnicas Generales</b>
-          <span class="qn-desc">Especificaciones técnicas generales de materiales</span>
+          <span class="qn-desc">Base documentos de especificación</span>
           <div class="qn-tooltip">Haz clic para ver el ciclo de generación y los documentos asociados a las Especificaciones Técnicas Generales.</div>
         </a>
-        <a class="quicknav-item" href="javascript:void(0)" onclick="document.getElementById('etg-circles').style.display='none'; document.getElementById('versiones-hist-level').style.display='flex';" style="--accent:var(--zs);--accent-l:var(--zs-l);--accent-d:var(--zs-d);--pill:#fff">
+        <a class="quicknav-item" href="javascript:void(0)" onclick="document.getElementById('etg-circles').style.display='none'; document.getElementById('doctec-level').style.display='flex';" style="--accent:var(--zs);--accent-l:var(--zs-l);--accent-d:var(--zs-d);--pill:#fff">
           <div class="quicknav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="15" rx="2"/><path d="M3.5 9.5h17M8 4.5v3M16 4.5v3"/></svg></div>
           <b>Documentos<br>técnicos</b>
           <span class="qn-desc">Guías, manuales, visores y cartillas</span>
-          <div class="qn-tooltip">Haz clic para ver las versiones históricas de las Especificaciones Técnicas Generales.</div>
+          <div class="qn-tooltip">Haz clic para ver los documentos técnicos asociados (guías, manuales y cartillas). Contenido próximamente.</div>
         </a>
       </div>
 
-      <!-- Nivel: Versiones Históricas (3 versiones) -->
+      <!-- Nivel: Documentos técnicos (espacio pendiente: el equipo debe entregar los documentos que se integrarán aquí) -->
+      <div id="doctec-level" style="display:none;flex-direction:column;flex:1 1 100%;width:100%;">
+        <a href="javascript:void(0)" onclick="document.getElementById('doctec-level').style.display='none'; document.getElementById('etg-circles').style.display='flex';" style="display:flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;color:var(--za-d);margin-bottom:18px;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" width="13" height="13"><path d="m15 6-6 6 6 6"/></svg>
+          Volver
+        </a>
+        <h2 style="font-size:19px;font-weight:700;color:var(--ink);margin:0 0 18px;text-align:center;">Documentos técnicos</h2>
+        <div id="doctec-soon" class="hist-soon" style="width:100%;">
+          <b>Documentos técnicos · Próximamente</b>
+          <p>Los documentos técnicos (guías, manuales y cartillas) se integrarán en este espacio una vez estén disponibles.</p>
+        </div>
+      </div>
+
+      <!-- Nivel: Versiones Históricas (3 versiones): se abre desde «Histórico Especificaciones» -->
       <div id="versiones-hist-level" style="display:none;flex-direction:column;flex:1 1 100%;width:100%;">
-        <a href="javascript:void(0)" onclick="document.getElementById('versiones-hist-level').style.display='none'; document.getElementById('etg-circles').style.display='flex';" style="display:flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;color:var(--za-d);margin-bottom:18px;">
+        <a href="javascript:void(0)" onclick="document.getElementById('versiones-hist-level').style.display='none'; document.getElementById('v-hist-circles').style.display='flex'; document.getElementById('v3-chapters-level').style.display='none'; document.getElementById('v3-chapter-docs-level').style.display='none'; document.getElementById('etg-reveal').style.display='flex';" style="display:flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;color:var(--za-d);margin-bottom:18px;">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" width="13" height="13"><path d="m15 6-6 6 6 6"/></svg>
           Volver
         </a>
@@ -1270,11 +1283,11 @@
             <span class="qn-desc">Documento completo por capítulos</span>
             <div class="qn-tooltip">Haz clic para ver el acto administrativo, el control de versiones, las versiones prácticas y el listado completo de capítulos.</div>
           </a>
-          <a class="quicknav-item" href="https://www.idu.gov.co/page/especificaciones-tecnicas-generales-de-materiales" style="--accent:var(--zs);--accent-l:var(--zs-l);--accent-d:var(--zs-d);--pill:#fff">
+          <a class="quicknav-item" href="javascript:void(0)" onclick="document.getElementById('etg-reveal').style.display='none'; document.getElementById('v-hist-circles').style.display='flex'; document.getElementById('v3-chapters-level').style.display='none'; document.getElementById('v3-chapter-docs-level').style.display='none'; document.getElementById('versiones-hist-level').style.display='flex';" style="--accent:var(--zs);--accent-l:var(--zs-l);--accent-d:var(--zs-d);--pill:#fff">
             <div class="quicknav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="15" rx="2"/><path d="M3.5 9.5h17M8 4.5v3M16 4.5v3"/></svg></div>
             <b>Histórico<br>Especificaciones</b>
             <span class="qn-desc">Versiones anteriores</span>
-            <div class="qn-tooltip">Consulta versiones anteriores de las Especificaciones Técnicas Generales (ET-IC-01) publicadas por el IDU.</div>
+            <div class="qn-tooltip">Haz clic para ver las versiones históricas de las Especificaciones Técnicas Generales (1.0, 2.0 y 3.0).</div>
           </a>
         </div>
       </div>
@@ -1693,7 +1706,7 @@
 
   function resetNested(){
     ['etg-circles','v-hist-circles','precios-circles'].forEach(function(id){ var e = document.getElementById(id); if (e) e.style.display = 'flex'; });
-    ['etg-reveal','etic01-level','chapter-docs-level','versiones-hist-level','v3-chapters-level','v3-chapter-docs-level',
+    ['etg-reveal','etic01-level','chapter-docs-level','doctec-level','versiones-hist-level','v3-chapters-level','v3-chapter-docs-level',
      'precios-historico-level','precios-hist-years-level','directorio-formatos-level','directorio-hist-level'].forEach(function(id){
       var e = document.getElementById(id); if (e) e.style.display = 'none';
     });
